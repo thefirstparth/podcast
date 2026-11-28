@@ -84,7 +84,11 @@ async function main() {
   const show = json("config/show.json"), voices = json("config/voices.json"), profile = json("profile.json");
   const key = LIVE ? process.env.GEMINI_KEY_LIVE : process.env.GEMINI_KEY_REHEARSAL;
   if (!key) throw new Error(`${LIVE ? "GEMINI_KEY_LIVE" : "GEMINI_KEY_REHEARSAL"} is not set`);
-  const now = Date.now(), day = new Date(now).toLocaleDateString("en-CA", { timeZone: profile.listener?.tz || "Asia/Kolkata" });
+  // (--date=YYYY-MM-DD, a run by hand only: the episode a missed day should have had, made later, under that day's
+  // date, so the next day's own run still makes its own; Parth, 29 Nov 00:24 IST, for 28 Nov. The facts are the same:
+  // everything since the last episode)
+  const asked = /^\d{4}-\d{2}-\d{2}$/.test(arg("date") || "") ? arg("date") : null;
+  const now = Date.now(), day = asked || new Date(now).toLocaleDateString("en-CA", { timeZone: profile.listener?.tz || "Asia/Kolkata" });
   const out = `${H}.out/${day}`; mkdirSync(out, { recursive: true });
   // today's episode, if out: a later run upgrades one that went out on the plain script (engine/fallback.mjs) with a
   // script Gemini wrote, and leaves any other alone
@@ -120,7 +124,7 @@ async function main() {
   const seconds = Math.round(L.seconds), bytes = statSync(mp3).size;
   log(`studio: ${v.form}, ${Math.floor(seconds / 60)} min ${seconds % 60} s, ${Math.round(bytes / 1024)} KB`);
   // the record of the episode: a title and description from the facts (code, not the writer)
-  const dateLabel = new Date(now).toLocaleDateString("en-GB", { timeZone: profile.listener?.tz || "Asia/Kolkata", weekday: "short", day: "numeric", month: "short" });
+  const dateLabel = new Date(asked ? `${day}T12:00:00+05:30` : now).toLocaleDateString("en-GB", { timeZone: profile.listener?.tz || "Asia/Kolkata", weekday: "short", day: "numeric", month: "short" });
   const meta = { date: day, published: new Date().toISOString(), seconds, bytes, title: `${dateLabel}: ${episodeTitle(P, profile.rivals || [])}`,
     description: P.running_order.flatMap(s => (s.items || []).map(id => P.items.find(i => i.id === id)?.line)).concat(P.running_order.flatMap(s => (s.news || []).map(n => n.headline))).filter(Boolean).filter((x, i, a) => a.indexOf(x) === i).slice(0, 8).join(". "),
     writer: r.best.model, voice: v.model, form: v.form };
@@ -150,7 +154,7 @@ async function main() {
   ledger.record(P, { published_at: meta.published, turns, fan: show.hosts.find(h => h.role === "fan")?.id, replace: upgrading });
   log(`feed: ${episodes.length} episode(s) -> ${base}/feed.xml`);
   // the message on Telegram (engine/telegram.mjs), with a word when yesterday had no episode at all
-  const yesterday = new Date(now - 864e5).toLocaleDateString("en-CA", { timeZone: profile.listener?.tz || "Asia/Kolkata" });
+  const yesterday = new Date(Date.parse(`${day}T12:00:00+05:30`) - 864e5).toLocaleDateString("en-CA", { timeZone: profile.listener?.tz || "Asia/Kolkata" });
   const missed = !upgrading && !all.some(x => x.tag_name === `ep-${yesterday}`) ? `\nThere was no episode yesterday (${yesterday}).` : "";
   const how = meta.writer === "code" ? " It is the plain script, written by code: Gemini's writers were busy. A later run today tries them again." : upgrading ? " It replaces this morning's plain script: Gemini wrote this one." : "";
   const sent = await tell(`${show.title} is ${upgrading ? "now written by Gemini" : "out"}: ${meta.title} (${Math.floor(seconds / 60)} min ${seconds % 60} s).${how}\n${a.browser_download_url}${missed}`);
