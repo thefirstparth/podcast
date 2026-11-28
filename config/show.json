@@ -273,6 +273,7 @@
   "standing_by_care": { "die-hard": ["now", "next", "after"], "follow": ["now"], "big-moments": [] },
   "signoff": "That's Side Effects of Sports for today. Same time tomorrow.",
   "text_models": [
+    "gemini-4-hydrogen",
     "gemini-3.8-flash",
     "gemini-3.7-flash",
     "gemini-3.6-flash",
@@ -308,6 +309,7 @@
   },
   "tts_models": [
     "gemini-3.8-flash-tts",
+    "gemini-3.8-flash-lite-tts",
     "gemini-3.1-flash-tts-preview",
     "gemini-2.5-flash-preview-tts"
   ],
