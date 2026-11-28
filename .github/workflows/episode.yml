@@ -1,8 +1,8 @@
-# The daily episode (engine/episode.mjs). Ready by 13:00 IST (Parth, 15 Oct): a Claude routine starts it at 12:28 IST; a
-# run takes about ten minutes.
-# GitHub's own timer is the safety net that needs nothing else: its scheduled runs start hours late (4.5 to 8 hours, 15 to
-# 21 Oct), so it fires every half hour through the night and morning, and a first, seconds-long job lets through only the
-# first run that lands after 12:28 IST on a day with no episode yet (Parth, 22 Oct). Scheduled runs are live.
+# The daily episode (engine/episode.mjs), started by GitHub alone (Parth, 28 Nov: "independent of Claude"). GitHub starts
+# scheduled runs late and runs only some of them (about three a day from the half-hourly list below, 22 Oct to 28 Nov), so
+# the workflow fires every half hour through the night and morning, and a first, seconds-long job lets through only the
+# first run that lands after 10:00 IST on a day with no episode yet (Parth, 28 Nov: from 10:00, out by 13:00). A run
+# takes about ten minutes. Scheduled runs are live.
 # test: the rehearsal key, nothing published; the MP3, script and pack are kept as the run's artifacts.
 # live: the live key; the episode goes to GitHub Releases and the feed to the gh-pages branch (GitHub Pages).
 # The live key is used only by the live runs and a redo Parth asks for (agreed 15 Oct).
@@ -18,7 +18,7 @@ on:
     - cron: "1,31 0-9 * * *"
 permissions: { contents: write }
 jobs:
-  # a scheduled run goes ahead only after 12:28 IST and only while today's episode is not out; a run started by hand
+  # a scheduled run goes ahead only after 10:00 IST and only while today's episode is not out; a run started by hand
   # always goes ahead
   gate:
     runs-on: ubuntu-latest
@@ -30,7 +30,7 @@ jobs:
         run: |
           day=$(TZ=Asia/Kolkata date +%F); now=$(TZ=Asia/Kolkata date +%H%M); go=true
           if [ "$EVENT" = "schedule" ]; then
-            if [ $((10#$now)) -lt 1228 ]; then go=false; echo "It is $now IST, before 12:28: nothing to do yet."
+            if [ $((10#$now)) -lt 1000 ]; then go=false; echo "It is $now IST, before 10:00: nothing to do yet."
             elif gh release view "ep-$day" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then go=false; echo "Today's episode ($day) is already out."
             fi
           fi
