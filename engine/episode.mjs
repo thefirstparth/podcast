@@ -108,7 +108,7 @@ async function main() {
   const save = r => { writeFileSync(`${out}/script.json`, JSON.stringify(r, null, 2)); writeFileSync(`${out}/script.md`, scriptMarkdown(r, P)); };
   // (--plain, test runs only: skip the Gemini writer to hear the plain script)
   const plainOnly = !LIVE && process.argv.includes("--plain");
-  const r = await writeScript(P, { key, show, profile, cap: plainOnly ? 0 : LIVE ? caps.writer : show.rehearsal_requests ?? 3, patience: (LIVE ? 15 : 6) * 60000, onTry: save });
+  const r = await writeScript(P, { key, show, profile, cap: plainOnly ? 0 : LIVE ? caps.writer : show.rehearsal_requests ?? 3, patience: (Number(arg("patience")) || (LIVE ? 15 : 6)) * 60000, onTry: save });
   save(r);
   if (!r.best) throw new Error(`no script passed the checks after ${r.requests} request(s)`);
   if (upgrading && r.best.model === "code") { log("Gemini still could not write: the plain episode stays"); summary("Gemini still could not write: today's plain episode stays."); return; }
