@@ -46,7 +46,7 @@ export function saidAgain(sentence, spoken) {
     return [spoken.slice(Math.max(0, i - 2), i + 1), spoken.slice(i, i + 3)].some(win => { const T = stems(win.join(" ")), both = [...S].filter(w => T.has(w)); return both.length >= 5 && both.length / S.size >= 0.45; });
   });
 }
-export function record(pack, { file = FILE, published_at = new Date().toISOString(), turns = [], fan = null } = {}) {
+export function record(pack, { file = FILE, published_at = new Date().toISOString(), turns = [], fan = null, replace = false } = {}) {
   const L = load(file), cut = Date.now() - KEEP_DAYS * 864e5;
   const results = [...pack.running_order.flatMap(s => s.items || []), ...pack.running_order.flatMap(s => (s.elsewhere || []).map(c => c.id))];
   const urls = pack.running_order.flatMap(s => [...(s.news || []), ...(s.elsewhere || [])]).flatMap(n => [...(n.links || []).map(l => l.url), n.text?.url, n.report?.url]).filter(Boolean);
@@ -58,7 +58,8 @@ export function record(pack, { file = FILE, published_at = new Date().toISOStrin
   // and what the hosts actually said about it (20 Oct: "Curry expected to play" was a new headline, and its text retold
   // the ankle scare from the day before): the next episodes' stories lose the sentences that say it again
   const spoken = turns.filter(t => !["ahead", "signoff", "cold-open"].includes(t.segment)).map(t => t.text).slice(0, 80);
-  L.episodes = [...L.episodes.filter(e => Date.parse(e.published_at) > cut), { published_at, results, urls, fan_said, told, spoken }];
+  // (an upgrade replaces the same day's plain episode in the record: runs from 10:00 to midnight IST share a UTC date)
+  L.episodes = [...L.episodes.filter(e => Date.parse(e.published_at) > cut && !(replace && String(e.published_at).slice(0, 10) === published_at.slice(0, 10))), { published_at, results, urls, fan_said, told, spoken }];
   write(file, L);
   return L;
 }

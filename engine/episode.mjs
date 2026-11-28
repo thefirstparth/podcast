@@ -19,6 +19,7 @@ import { tell } from "./telegram.mjs";
 const H = new URL("../", import.meta.url).pathname, json = p => JSON.parse(readFileSync(`${H}${p}`, "utf8"));
 const arg = k => process.argv.find(a => a.startsWith(`--${k}=`))?.split("=")[1];
 const MODE = arg("mode") || "test", LIVE = MODE === "live";
+let upgrading = false;
 const log = (...a) => console.log("episode:", ...a);
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -85,9 +86,14 @@ async function main() {
   if (!key) throw new Error(`${LIVE ? "GEMINI_KEY_LIVE" : "GEMINI_KEY_REHEARSAL"} is not set`);
   const now = Date.now(), day = new Date(now).toLocaleDateString("en-CA", { timeZone: profile.listener?.tz || "Asia/Kolkata" });
   const out = `${H}.out/${day}`; mkdirSync(out, { recursive: true });
+  // today's episode, if out: a later run upgrades one that went out on the plain script (engine/fallback.mjs) with a
+  // script Gemini wrote, and leaves any other alone
+  let done = null;
   if (LIVE) {
-    const done = await gh(`/releases/tags/ep-${day}`).catch(() => null);
-    if (done && !process.argv.includes("--force")) { log(`today's episode (${day}) is already published`); summary(`Today's episode (${day}) was already published.`); return; }
+    done = await gh(`/releases/tags/ep-${day}`).catch(() => null);
+    const plain = done && /"writer":\s*"code"/.test(String(done.body || ""));
+    if (done && plain && !process.argv.includes("--force")) { upgrading = true; log(`today's episode (${day}) went out on the plain script: asking the Gemini writers again`); }
+    else if (done && !process.argv.includes("--force")) { log(`today's episode (${day}) is already published`); summary(`Today's episode (${day}) was already published.`); return; }
   }
   // 1. the pack
   const P = await buildPack({ now });
@@ -96,9 +102,12 @@ async function main() {
   // 2. the script
   const caps = show.live_requests || { writer: 4, voice: 6 };
   const save = r => { writeFileSync(`${out}/script.json`, JSON.stringify(r, null, 2)); writeFileSync(`${out}/script.md`, scriptMarkdown(r, P)); };
-  const r = await writeScript(P, { key, show, profile, cap: LIVE ? caps.writer : show.rehearsal_requests ?? 3, onTry: save });
+  // (--plain, test runs only: skip the Gemini writer to hear the plain script)
+  const plainOnly = !LIVE && process.argv.includes("--plain");
+  const r = await writeScript(P, { key, show, profile, cap: plainOnly ? 0 : LIVE ? caps.writer : show.rehearsal_requests ?? 3, patience: (LIVE ? 15 : 6) * 60000, onTry: save });
   save(r);
   if (!r.best) throw new Error(`no script passed the checks after ${r.requests} request(s)`);
+  if (upgrading && r.best.model === "code") { log("Gemini still could not write: the plain episode stays"); summary("Gemini still could not write: today's plain episode stays."); return; }
   const turns = r.best.turns;
   log(`script: ${r.best.model}, ${turns.length} turns`);
   // 3. the voices
@@ -119,6 +128,8 @@ async function main() {
   summary(`## ${meta.title}\n${Math.floor(seconds / 60)} min ${seconds % 60} s. Script by ${meta.writer}; voices by ${meta.voice} (${v.form}). ${LIVE ? "Published." : "Test run: nothing published; the MP3 is in the run's artifacts."}`);
   if (!LIVE) return;
   // 5. live: the release (MP3 and transcript), the feed for the Pages site, the memory of what was said
+  // an upgrade takes the plain episode's place (the release and its tag go; the new one is made under the same tag)
+  if (upgrading && done) { await gh(`/releases/${done.id}`, { method: "DELETE" }).catch(() => {}); await gh(`/git/refs/tags/ep-${day}`, { method: "DELETE" }).catch(() => {}); log("the plain episode is replaced"); }
   const rel = await gh(`/releases`, { method: "POST", body: JSON.stringify({ tag_name: `ep-${day}`, name: meta.title, body: "```json\n" + JSON.stringify(meta, null, 1) + "\n```" }) });
   const up = async (file, name, type) => gh(`${rel.upload_url.replace(/\{.*$/, "")}?name=${name}`, { method: "POST", headers: { "content-type": type }, body: readFileSync(file) });
   const a = await up(mp3, `episode-${day}.mp3`, "audio/mpeg"), t = vtt ? await up(`${out}/episode.vtt`, `episode-${day}.vtt`, "text/vtt") : null;
@@ -136,12 +147,13 @@ async function main() {
   writeFileSync(`${H}.out/site/feed.xml`, feedXML({ show, base, episodes, image }));
   writeFileSync(`${H}.out/site/index.html`, siteHTML({ show, base, image }));
   writeFileSync(`${H}.out/site/.nojekyll`, "");
-  ledger.record(P, { published_at: meta.published, turns, fan: show.hosts.find(h => h.role === "fan")?.id });
+  ledger.record(P, { published_at: meta.published, turns, fan: show.hosts.find(h => h.role === "fan")?.id, replace: upgrading });
   log(`feed: ${episodes.length} episode(s) -> ${base}/feed.xml`);
   // the message on Telegram (engine/telegram.mjs), with a word when yesterday had no episode at all
   const yesterday = new Date(now - 864e5).toLocaleDateString("en-CA", { timeZone: profile.listener?.tz || "Asia/Kolkata" });
-  const missed = !all.some(x => x.tag_name === `ep-${yesterday}`) ? `\nThere was no episode yesterday (${yesterday}).` : "";
-  const sent = await tell(`${show.title} is out: ${meta.title} (${Math.floor(seconds / 60)} min ${seconds % 60} s).\n${a.browser_download_url}${missed}`);
+  const missed = !upgrading && !all.some(x => x.tag_name === `ep-${yesterday}`) ? `\nThere was no episode yesterday (${yesterday}).` : "";
+  const how = meta.writer === "code" ? " It is the plain script, written by code: Gemini's writers were busy. A later run today tries them again." : upgrading ? " It replaces this morning's plain script: Gemini wrote this one." : "";
+  const sent = await tell(`${show.title} is ${upgrading ? "now written by Gemini" : "out"}: ${meta.title} (${Math.floor(seconds / 60)} min ${seconds % 60} s).${how}\n${a.browser_download_url}${missed}`);
   log(`telegram: ${sent.sent ? "sent" : sent.reason}`);
 }
 
@@ -151,7 +163,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     console.error("episode: failed:", e.message);
     try { nudge(e.message, json("config/show.json")); } catch {}
     // a live run that could not make the episode says so on Telegram, every time it happens
-    if (LIVE) { const sent = await tell(`Today's ${json("config/show.json").title || "episode"} could not be made: ${String(e.message).slice(0, 300)}\nGitHub tries again if another run starts today (from 10:00 IST); otherwise the next episode catches up.`); log(`telegram: ${sent.sent ? "sent" : sent.reason}`); }
+    // (an upgrade that fails leaves the plain episode out: nothing to report)
+    if (LIVE && !upgrading) { const sent = await tell(`Today's ${json("config/show.json").title || "episode"} could not be made: ${String(e.message).slice(0, 300)}\nGitHub tries again if another run starts today (from 10:00 IST); otherwise the next episode catches up.`); log(`telegram: ${sent.sent ? "sent" : sent.reason}`); }
     process.exit(1);
   });
 }

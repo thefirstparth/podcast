@@ -7,6 +7,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { ensureProxy } from "./http.mjs";
 import { buildPack, packMarkdown } from "./pack.mjs";
 import { checkScript, oldNewsTurns, repeats, redCardTurns } from "./checks.mjs";
+import { fallbackScript } from "./fallback.mjs";
 
 const H = new URL("../", import.meta.url).pathname;
 const json = p => JSON.parse(readFileSync(`${H}${p}`, "utf8"));
@@ -98,12 +99,14 @@ async function gemini(model, key, text) {
   return JSON.parse(body.slice(body.indexOf("{"), body.lastIndexOf("}") + 1)).turns;
 }
 
-export async function writeScript(P, { show = json("config/show.json"), profile = json("profile.json"), key, cap = show.rehearsal_requests ?? 3, log = console.log, onTry = () => {} } = {}) {
+export async function writeScript(P, { show = json("config/show.json"), profile = json("profile.json"), key, cap = show.rehearsal_requests ?? 3, patience = 15 * 60000, pause = 60000, plain = true, log = console.log, onTry = () => {} } = {}) {
   const base = prompt(P, show), opts = { hosts: show.hosts.map(h => h.id), rivals: profile.rivals || [], listener: profile.listener?.name, title: show.title };
   const tries = [];
-  let asks = 0, model = null, last = null;
-  const models = [...show.text_models];
-  while (asks < cap) {
+  // a busy Gemini is waited out, for up to `patience` (Parth, 28 Nov: on 19 and 21 Nov and 28 Nov every writer answered
+  // "high demand" once and the day had no episode): a busy answer costs no try, the models take turns, a minute apart
+  let asks = 0, model = null, last = null, waits = 0;
+  const models = [...show.text_models], until = Date.now() + patience;
+  while (asks < cap && Date.now() < until) {
     const text = last ? `${base}\n\nYOUR LAST SCRIPT HAD THESE PROBLEMS. Rewrite the whole script and fix every one:\n${last.problems.map(p => `- ${p.msg}`).join("\n")}\n\nYOUR LAST SCRIPT:\n${JSON.stringify({ turns: last.turns })}` : base;
     const m = model || models[0];
     asks++;
@@ -119,14 +122,22 @@ export async function writeScript(P, { show = json("config/show.json"), profile 
       if (!problems.length) break;
     } catch (e) {
       log(`writer ${m}: ${e.message}`);
-      // busy (503, a 429 that is not the day's limit): a minute's wait; then the next model if the first never answered
-      if (e.http === 503 || (e.http === 429 && !/per ?day|limit: 0/i.test(e.message))) await new Promise(r => setTimeout(r, 60000));
-      if (!model) { models.shift(); if (!models.length) break; } else if (models.length > 1) { model = models.find(x => x !== m) || model; }
+      // busy (503, 500, a 429 that is not the day's limit, a request that timed out): a minute's wait, and the try is not
+      // counted; a model that is busy (or answered with broken JSON) goes to the back of the queue, one that refuses for
+      // good (not found, the day's limit) leaves it
+      const busy = [500, 503].includes(e.http) || (e.http === 429 && !/per ?day|limit: 0/i.test(e.message)) || (!e.http && /fetch failed|abort|timeout/i.test(e.message));
+      if (busy) { asks--; waits++; if (Date.now() + pause >= until) break; await new Promise(r => setTimeout(r, pause)); }
+      if (!model) { const x = models.shift(); if (busy || !e.http) models.push(x); if (!models.length) break; }
+      else if (models.length > 1) { model = models.find(x => x !== m) || model; }
     }
   }
+  if (waits) log(`writer: Gemini was busy ${waits} time(s)`);
   // Old news never reaches the voice, whatever the writer did (Parth, 18 Oct: no dependence on the writer): code takes out
   // any line that still tells an old result
-  const best = bestOf(tries);
+  // no script from Gemini that passes the hard checks: the plain script, written by code from the same facts
+  // (engine/fallback.mjs); it goes through the same checks below
+  let best = bestOf(tries);
+  if (!best && plain) { best = { turns: fallbackScript(P, show), problems: [], model: "code", request: asks }; log(`writer: no Gemini script, so the plain script written by code (${best.turns.length} turns)`); }
   // (with the question it answers, or the answer to it, so the conversation does not dangle)
   if (best) { const drop = new Set(oldNewsTurns(best.turns, P).flatMap(({ i }) => [i, ...(/\?\s*$/.test(best.turns[i].text) ? [i + 1] : []), ...(i > 0 && /\?\s*$/.test(best.turns[i - 1].text) ? [i - 1] : [])]).filter(i => i < best.turns.length)); if (drop.size) { log(`writer: ${drop.size} line(s) telling old news taken out by code`); best.turns = best.turns.filter((_, i) => !drop.has(i)); best.removed = drop.size; } }
   // and any line about a sport the listener ruled out (Parth, 18 Oct: "no women anywhere"), by code

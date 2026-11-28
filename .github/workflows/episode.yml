@@ -12,13 +12,15 @@ on:
     inputs:
       mode: { description: "test (rehearsal key, nothing published) or live", type: choice, options: [test, live], default: test }
       force: { description: "Live only: make it again even if today's is published", type: boolean, default: false }
+      plain: { description: "Test only: skip the Gemini writer and voice the plain script written by code", type: boolean, default: false }
   schedule:
     # every half hour from 03:31 to 15:01 IST, in UTC (odd minutes: GitHub starts runs set on the hour later still)
     - cron: "1,31 22,23 * * *"
     - cron: "1,31 0-9 * * *"
 permissions: { contents: write }
 jobs:
-  # a scheduled run goes ahead only after 10:00 IST and only while today's episode is not out; a run started by hand
+  # a scheduled run goes ahead only after 10:00 IST and only while today's episode is not out (or went out on the plain
+  # script, which it tries to upgrade); a run started by hand
   # always goes ahead
   gate:
     runs-on: ubuntu-latest
@@ -31,7 +33,10 @@ jobs:
           day=$(TZ=Asia/Kolkata date +%F); now=$(TZ=Asia/Kolkata date +%H%M); go=true
           if [ "$EVENT" = "schedule" ]; then
             if [ $((10#$now)) -lt 1000 ]; then go=false; echo "It is $now IST, before 10:00: nothing to do yet."
-            elif gh release view "ep-$day" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then go=false; echo "Today's episode ($day) is already out."
+            elif gh release view "ep-$day" -R "$GITHUB_REPOSITORY" --json body -q .body > release.txt 2>/dev/null; then
+              # an episode on the plain script (written by code while Gemini was busy) gets another try at the writers
+              if grep -q '"writer": "code"' release.txt; then echo "Today's episode is the plain script: trying the Gemini writers again."
+              else go=false; echo "Today's episode ($day) is already out."; fi
             fi
           fi
           echo "go=$go" >> "$GITHUB_OUTPUT"
@@ -63,7 +68,7 @@ jobs:
           GEMINI_KEY_REHEARSAL: ${{ github.event_name != 'schedule' && inputs.mode != 'live' && secrets.GEMINI_KEY_REHEARSAL || '' }}
           GEMINI_KEY_LIVE: ${{ (github.event_name == 'schedule' || inputs.mode == 'live') && secrets.GEMINI_KEY_LIVE || '' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node engine/episode.mjs --mode=${{ github.event_name == 'schedule' && 'live' || inputs.mode || 'test' }} ${{ inputs.force && '--force' || '' }}
+        run: node engine/episode.mjs --mode=${{ github.event_name == 'schedule' && 'live' || inputs.mode || 'test' }} ${{ inputs.force && '--force' || '' }} ${{ inputs.plain && '--plain' || '' }}
       # a live run that failed before the episode code ran (the runner's setup) says so on Telegram too; when the code
       # ran, it has already said so itself
       - name: Tell Parth the run failed early
