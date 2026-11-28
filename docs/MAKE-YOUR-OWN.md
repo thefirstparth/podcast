@@ -59,7 +59,10 @@ Settings, then Pages: deploy from the `gh-pages` branch. Your feed will be at `h
 ## 6. Pick your time
 Your episode's time is the `1000` in the `gate` job of `.github/workflows/episode.yml`: the first scheduled run after that time (in your time zone, `TZ=` on the same line) makes the episode. GitHub starts scheduled runs hours late, so the workflow fires every half hour through the night and morning (the two `cron` lines, in UTC) and every run before your time, or after the day's episode is out, stops within seconds. Move the `cron` hours with your time: start them about nine hours before it and end them about two hours after. A run takes about ten minutes.
 
-## 7. Rehearse, then go live
+## 7. Optional: a Telegram message each day
+To hear on Telegram when the episode is out (or that a run failed), make a bot with @BotFather, send it any message, and add its token as the Actions secret `TELEGRAM_BOT_TOKEN` (and, if you know it, your chat id as `TELEGRAM_CHAT_ID`). Without them nothing is sent.
+
+## 8. Rehearse, then go live
 1. In Actions, run the rehearse workflow. It writes a script from today's real data with the rehearsal key and commits it to `rehearsals/`. Read it.
 2. In Actions, run the episode workflow with mode `test`. It makes the full MP3 without publishing it; download it from the run.
 3. When you like it, leave the schedule on. The first scheduled run publishes your first episode.

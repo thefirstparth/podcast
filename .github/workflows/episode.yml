@@ -56,11 +56,24 @@ jobs:
           python3 -m pip install -q -r engine/audio/requirements-verify.txt
           python3 -c "from faster_whisper import WhisperModel; WhisperModel('base.en', device='cpu', compute_type='int8'); print('listening check ready')"
       - name: Make the episode
+        id: make
         env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_KEY_REHEARSAL: ${{ github.event_name != 'schedule' && inputs.mode != 'live' && secrets.GEMINI_KEY_REHEARSAL || '' }}
           GEMINI_KEY_LIVE: ${{ (github.event_name == 'schedule' || inputs.mode == 'live') && secrets.GEMINI_KEY_LIVE || '' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node engine/episode.mjs --mode=${{ github.event_name == 'schedule' && 'live' || inputs.mode || 'test' }} ${{ inputs.force && '--force' || '' }}
+      # a live run that failed before the episode code ran (the runner's setup) says so on Telegram too; when the code
+      # ran, it has already said so itself
+      - name: Tell Parth the run failed early
+        if: ${{ failure() && steps.make.outcome != 'failure' && (github.event_name == 'schedule' || inputs.mode == 'live') }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          node engine/telegram.mjs "Today's Side Effects of Sports could not be made: the GitHub run failed while setting up ($RUN). GitHub tries again if another run starts today."
       - if: always()
         uses: actions/upload-artifact@v4
         with:

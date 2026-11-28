@@ -14,6 +14,7 @@ import { voiceScript } from "./voice.mjs";
 import { layout, mix } from "./audio/studio.mjs";
 import { vttOf } from "./audio/lib.mjs";
 import * as ledger from "./ledger.mjs";
+import { tell } from "./telegram.mjs";
 
 const H = new URL("../", import.meta.url).pathname, json = p => JSON.parse(readFileSync(`${H}${p}`, "utf8"));
 const arg = k => process.argv.find(a => a.startsWith(`--${k}=`))?.split("=")[1];
@@ -137,13 +138,20 @@ async function main() {
   writeFileSync(`${H}.out/site/.nojekyll`, "");
   ledger.record(P, { published_at: meta.published, turns, fan: show.hosts.find(h => h.role === "fan")?.id });
   log(`feed: ${episodes.length} episode(s) -> ${base}/feed.xml`);
+  // the message on Telegram (engine/telegram.mjs), with a word when yesterday had no episode at all
+  const yesterday = new Date(now - 864e5).toLocaleDateString("en-CA", { timeZone: profile.listener?.tz || "Asia/Kolkata" });
+  const missed = !all.some(x => x.tag_name === `ep-${yesterday}`) ? `\nThere was no episode yesterday (${yesterday}).` : "";
+  const sent = await tell(`${show.title} is out: ${meta.title} (${Math.floor(seconds / 60)} min ${seconds % 60} s).\n${a.browser_download_url}${missed}`);
+  log(`telegram: ${sent.sent ? "sent" : sent.reason}`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   ensureProxy();
-  main().catch(e => {
+  main().catch(async e => {
     console.error("episode: failed:", e.message);
     try { nudge(e.message, json("config/show.json")); } catch {}
+    // a live run that could not make the episode says so on Telegram, every time it happens
+    if (LIVE) { const sent = await tell(`Today's ${json("config/show.json").title || "episode"} could not be made: ${String(e.message).slice(0, 300)}\nGitHub tries again if another run starts today (from 10:00 IST); otherwise the next episode catches up.`); log(`telegram: ${sent.sent ? "sent" : sent.reason}`); }
     process.exit(1);
   });
 }
