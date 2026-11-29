@@ -39,7 +39,8 @@ export function siteHTML({ show, base, image }) {
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${esc(title)}</title>
 <style>body{font:17px/1.55 system-ui,sans-serif;max-width:34rem;margin:2.5rem auto;padding:0 1rem;color:#1d1f1e;background:#fbfaf7}img{width:100%;max-width:22rem;border-radius:12px;display:block;margin:0 0 1.5rem}code{display:block;padding:.8rem;border-radius:8px;background:#ecebe6;word-break:break-all;font-size:15px}@media(prefers-color-scheme:dark){body{color:#ecebe6;background:#111312}code{background:#222524}}</style></head>
 <body>${image ? `<img src="${esc(image)}" alt="${esc(title)} cover">` : ""}<h1>${esc(title)}</h1><p>${esc(show.description || "")}</p>
-<p>To listen, add this link in your podcast app (Apple Podcasts: Library, then Follow a Show by URL):</p><code>${esc(feed)}</code></body></html>
+${show.spotify ? `<p><a href="${esc(show.spotify)}">Listen on Spotify</a></p>` : ""}
+<p>${show.spotify ? "Or add" : "To listen, add"} this link in your podcast app (Apple Podcasts: Library, then Follow a Show by URL):</p><code>${esc(feed)}</code></body></html>
 `;
 }
 
