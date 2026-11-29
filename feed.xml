@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Sun 29 Nov: Real Madrid 1-2 Alavés</title>
+    <description>Real Madrid 1-2 Alavés. Sport: Real Madrid fans have had enough of Vinicius, and stacking forwards did not save Mourinho. Real Madrid makes Alexis Mac Allister transfer plan amid Liverpool contract talks. Alaves Hand Real Madrid a Major Blow With Surprise La Liga Victory. Siraj misses out again, India pick Prasidh Krishna as Akash Deep's concussion substitute. Dhruv Jurel fights, Jasprit Bumrah ends wicket drought but New Zealand still in driver's seat. 'Siraj could be too fresh to come in': Ashwin explains India's choice of substitute. India all out for 246 on day three, New Zealand lead by 110 runs</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-29/episode-2026-11-29.mp3" length="6409029" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-29/episode-2026-11-29.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-11-29</guid>
+    <pubDate>Sun, 29 Nov 2026 05:59:04 GMT</pubDate>
+    <itunes:duration>400</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Sat 28 Nov: Regular Season: Portland Trail Blazers 116-94 Golden State Warriors</title>
     <description>Regular Season: Portland Trail Blazers 116-94 Golden State Warriors. OFFICIAL: Brahim Díaz signs Real Madrid contract extension. Mendy returns to Real Madrid’s squad list. Real Madrid announce squad for La Liga match against Alavés. Zabiri is LaLiga's most dangerous striker outside Real Madrid and Barcelona in the last 13 years. India's batting falters on testing Christchurch surface as New Zealand undo Akash Deep's hard work on Day 2. 'Who Will Win Tests For India?' 2011 World Cup Winner's Blunt Question After Mohammed Siraj Snub. Wicketless Jasprit Bumrah: worrying signs or statistical quirk?</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-28/episode-2026-11-28.mp3" length="8220882" type="audio/mpeg"/>
@@ -294,16 +304,6 @@
     <guid isPermaLink="false">sports-2026-10-16</guid>
     <pubDate>Fri, 16 Oct 2026 07:23:54 GMT</pubDate>
     <itunes:duration>396</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Thu 15 Oct: AS Roma 3-4 Real Madrid</title>
-    <description>AS Roma 3-4 Real Madrid. 4th T20I v West Indies, Hyderabad: West Indies won by 24 runs. Preseason: Los Angeles Lakers 89-101 Golden State Warriors</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-15/episode-2026-10-15.mp3" length="9384063" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-15/episode-2026-10-15.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-10-15</guid>
-    <pubDate>Thu, 15 Oct 2026 07:13:04 GMT</pubDate>
-    <itunes:duration>586</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
