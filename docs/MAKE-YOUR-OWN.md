@@ -54,7 +54,7 @@ Add both keys in your fork: Settings, then Secrets and variables, then Actions, 
 Gemini's free tier is not offered in the EU, the UK or Switzerland. Google may use what free-tier requests contain to improve its models.
 
 ## 5. Turn on the feed
-Settings, then Pages: deploy from the `gh-pages` branch. Your feed will be at `https://<your-user>.github.io/<repo>/feed.xml`. In Apple Podcasts, go to Library, then Follow a Show by URL. Pocket Casts and Overcast can also add a feed by URL. The feed asks podcast directories not to list it.
+Settings, then Pages: deploy from the `gh-pages` branch. Your feed will be at `https://<your-user>.github.io/<repo>/feed.xml`. In Apple Podcasts, go to Library, then Follow a Show by URL. Pocket Casts and Overcast can also add a feed by URL. With `"listed": false` in `config/show.json` the feed asks podcast directories not to list it (private); with `true` it is public, and you can submit it to Spotify (creators.spotify.com, "Add your podcast", paste the feed's address; Spotify emails a code to the owner email in `config/show.json`). Spotify has no way to follow a private feed by its address.
 
 ## 6. Pick your time
 Your episode's time is the `1000` in the `gate` job of `.github/workflows/episode.yml`: the first scheduled run after that time (in your time zone, `TZ=` on the same line) makes the episode. GitHub starts scheduled runs hours late, so the workflow fires every half hour through the night and morning (the two `cron` lines, in UTC) and every run before your time, or after the day's episode is out, stops within seconds. Move the `cron` hours with your time: start them about nine hours before it and end them about two hours after. A run takes about ten minutes.

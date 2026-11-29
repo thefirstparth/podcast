@@ -84,3 +84,9 @@ test("an article cut to length ends on a whole sentence", async () => {
   const { toSentence } = await import("../engine/fetch/news.mjs");
   assert.equal(toSentence("Kerr says Curry is fine and expected to play on Wednesday. The Dubs are already without Jimmy Butler III, Moses"), "Kerr says Curry is fine and expected to play on Wednesday.");
 });
+test("a listed show's feed lets directories list it; an unlisted one asks them not to", async () => {
+  const { feedXML } = await import("../engine/episode.mjs");
+  const show = { title: "Side Effects of Sports", owner: { name: "P", email: "p@example.com" } }, ep = { base: "https://x", episodes: [], image: null };
+  assert.ok(!/itunes:block/.test(feedXML({ show: { ...show, listed: true }, ...ep })));
+  assert.match(feedXML({ show, ...ep }), /<itunes:block>Yes<\/itunes:block>/);
+});

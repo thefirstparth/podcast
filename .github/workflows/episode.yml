@@ -14,6 +14,7 @@ on:
       force: { description: "Live only: make it again even if today's is published", type: boolean, default: false }
       plain: { description: "Test only: skip the Gemini writer and voice the plain script written by code", type: boolean, default: false }
       date: { description: "Optional, YYYY-MM-DD: make a missed day's episode under that date (empty: today)", type: string, default: "" }
+      feed_only: { description: "Live only: rebuild the feed and the site from the published episodes, no new episode", type: boolean, default: false }
   schedule:
     # every half hour from 03:31 to 15:01 IST, in UTC (odd minutes: GitHub starts runs set on the hour later still)
     - cron: "1,31 22,23 * * *"
@@ -69,7 +70,7 @@ jobs:
           GEMINI_KEY_REHEARSAL: ${{ github.event_name != 'schedule' && inputs.mode != 'live' && secrets.GEMINI_KEY_REHEARSAL || '' }}
           GEMINI_KEY_LIVE: ${{ (github.event_name == 'schedule' || inputs.mode == 'live') && secrets.GEMINI_KEY_LIVE || '' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node engine/episode.mjs --mode=${{ github.event_name == 'schedule' && 'live' || inputs.mode || 'test' }} ${{ inputs.force && '--force' || '' }} ${{ inputs.plain && '--plain' || '' }} ${{ inputs.date && format('--date={0}', inputs.date) || '' }}
+        run: node engine/episode.mjs --mode=${{ github.event_name == 'schedule' && 'live' || inputs.mode || 'test' }} ${{ inputs.force && '--force' || '' }} ${{ inputs.plain && '--plain' || '' }} ${{ inputs.date && format('--date={0}', inputs.date) || '' }} ${{ inputs.feed_only && '--feed' || '' }}
       # a live run that failed before the episode code ran (the runner's setup) says so on Telegram too; when the code
       # ran, it has already said so itself
       - name: Tell Parth the run failed early
@@ -102,7 +103,7 @@ jobs:
   # for at least 3 to 4 hours"). The plain one is already out, so this never makes the episode late.
   upgrade:
     needs: episode
-    if: ${{ needs.episode.result == 'success' && (github.event_name == 'schedule' || inputs.mode == 'live') && !inputs.date }}
+    if: ${{ needs.episode.result == 'success' && (github.event_name == 'schedule' || inputs.mode == 'live') && !inputs.date && !inputs.feed_only }}
     concurrency: { group: episode, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 300

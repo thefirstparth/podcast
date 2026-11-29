@@ -65,7 +65,7 @@ export function feedXML({ show, base, episodes, image }) {
   <language>en-in</language>
   <itunes:author>${esc(O.name || "")}</itunes:author>
   <itunes:owner><itunes:name>${esc(O.name || "")}</itunes:name><itunes:email>${esc(O.email || "")}</itunes:email></itunes:owner>
-  <itunes:block>Yes</itunes:block>
+${show.listed ? "" : "  <itunes:block>Yes</itunes:block>\n"}  <itunes:type>episodic</itunes:type>
   <itunes:category text="Sports"/>
   <itunes:explicit>false</itunes:explicit>${image ? `\n  <itunes:image href="${esc(image)}"/>` : ""}
 ${items}
@@ -80,7 +80,32 @@ async function gh(path, opt = {}) {
   return r.status === 204 ? null : r.json();
 }
 
+// The Pages site from the published episodes (GitHub Releases): the feed, the front page
+function writeSite(show, all) {
+  const episodes = all.slice(0, show.keep_episodes || 30).map(x => {
+    let m = {}; try { m = JSON.parse(String(x.body).replace(/^```json\n|\n```$/g, "")); } catch {}
+    const mp = x.assets.find(s => s.name.endsWith(".mp3")), tv = x.assets.find(s => s.name.endsWith(".vtt"));
+    return mp ? { ...m, date: x.tag_name.slice(3), url: mp.browser_download_url, bytes: mp.size, transcript: tv?.browser_download_url, published: m.published || x.published_at, title: m.title || x.name, description: m.description || "", seconds: m.seconds || 0 } : null;
+  }).filter(Boolean);
+  const [owner, name] = process.env.GITHUB_REPOSITORY.split("/"), base = `https://${owner}.github.io/${name}`;
+  mkdirSync(`${H}.out/site`, { recursive: true });
+  const image = existsSync(`${H}cover.jpg`) ? `${base}/cover.jpg` : null;
+  writeFileSync(`${H}.out/site/feed.xml`, feedXML({ show, base, episodes, image }));
+  writeFileSync(`${H}.out/site/index.html`, siteHTML({ show, base, image }));
+  writeFileSync(`${H}.out/site/.nojekyll`, "");
+  return { episodes, base };
+}
+
 async function main() {
+  // (--feed, live: only rebuild the feed and the site from the published episodes, no new episode; Parth, 29 Nov, when
+  // the show became public for Spotify)
+  if (LIVE && process.argv.includes("--feed")) {
+    const show = json("config/show.json");
+    const all = (await gh(`/releases?per_page=100`)).filter(x => /^ep-\d{4}-\d{2}-\d{2}$/.test(x.tag_name)).sort((x, y) => y.tag_name.localeCompare(x.tag_name));
+    const { episodes, base } = writeSite(show, all);
+    log(`feed only: ${episodes.length} episode(s) -> ${base}/feed.xml (${show.listed ? "listed" : "not listed"})`);
+    return;
+  }
   const show = json("config/show.json"), voices = json("config/voices.json"), profile = json("profile.json");
   const key = LIVE ? process.env.GEMINI_KEY_LIVE : process.env.GEMINI_KEY_REHEARSAL;
   if (!key) throw new Error(`${LIVE ? "GEMINI_KEY_LIVE" : "GEMINI_KEY_REHEARSAL"} is not set`);
@@ -140,17 +165,7 @@ async function main() {
   log(`published: ${a.browser_download_url}`);
   const all = (await gh(`/releases?per_page=100`)).filter(x => /^ep-\d{4}-\d{2}-\d{2}$/.test(x.tag_name)).sort((x, y) => y.tag_name.localeCompare(x.tag_name));
   for (const old of all.slice(show.keep_episodes || 30)) { await gh(`/releases/${old.id}`, { method: "DELETE" }).catch(() => {}); await gh(`/git/refs/tags/${old.tag_name}`, { method: "DELETE" }).catch(() => {}); }
-  const episodes = all.slice(0, show.keep_episodes || 30).map(x => {
-    let m = {}; try { m = JSON.parse(String(x.body).replace(/^```json\n|\n```$/g, "")); } catch {}
-    const mp = x.assets.find(s => s.name.endsWith(".mp3")), tv = x.assets.find(s => s.name.endsWith(".vtt"));
-    return mp ? { ...m, date: x.tag_name.slice(3), url: mp.browser_download_url, bytes: mp.size, transcript: tv?.browser_download_url, published: m.published || x.published_at, title: m.title || x.name, description: m.description || "", seconds: m.seconds || 0 } : null;
-  }).filter(Boolean);
-  const [owner, name] = process.env.GITHUB_REPOSITORY.split("/"), base = `https://${owner}.github.io/${name}`;
-  mkdirSync(`${H}.out/site`, { recursive: true });
-  const image = existsSync(`${H}cover.jpg`) ? `${base}/cover.jpg` : null;
-  writeFileSync(`${H}.out/site/feed.xml`, feedXML({ show, base, episodes, image }));
-  writeFileSync(`${H}.out/site/index.html`, siteHTML({ show, base, image }));
-  writeFileSync(`${H}.out/site/.nojekyll`, "");
+  const { episodes, base } = writeSite(show, all);
   ledger.record(P, { published_at: meta.published, turns, fan: show.hosts.find(h => h.role === "fan")?.id, replace: upgrading });
   log(`feed: ${episodes.length} episode(s) -> ${base}/feed.xml`);
   // the message on Telegram (engine/telegram.mjs), with a word when yesterday had no episode at all
