@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Mon 30 Nov: Qatar Grand Prix race: Max Verstappen P4 from grid P6</title>
+    <description>Qatar Grand Prix race: Max Verstappen P4 from grid P6. Regular Season: Golden State Warriors 105-103 LA Clippers. Real Madrid stumble in La Liga title chase with 2-1 loss to Alaves as Jude Bellingham sees red. Bellingham takes accountability for his red card against Alavés. TOP 10 PLAYERS: Real Madrid 1–2 Deportivo Alavés. AC Milan to offer Real Madrid buy-back clause in new Endrick bid. India vs New Zealand, 2nd Test: Rahul, Padikkal keep visitors afloat in chase of 418. Rahul, Padikkal lead India's fight to keep win alive</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-30/episode-2026-11-30.mp3" length="7508679" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-30/episode-2026-11-30.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 06:50:17 GMT</pubDate>
+    <itunes:duration>469</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Sun 29 Nov: Real Madrid 1-2 Alavés</title>
     <description>Real Madrid 1-2 Alavés. Sport: Real Madrid fans have had enough of Vinicius, and stacking forwards did not save Mourinho. Real Madrid makes Alexis Mac Allister transfer plan amid Liverpool contract talks. Alaves Hand Real Madrid a Major Blow With Surprise La Liga Victory. Siraj misses out again, India pick Prasidh Krishna as Akash Deep's concussion substitute. Dhruv Jurel fights, Jasprit Bumrah ends wicket drought but New Zealand still in driver's seat. 'Siraj could be too fresh to come in': Ashwin explains India's choice of substitute. India all out for 246 on day three, New Zealand lead by 110 runs</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-29/episode-2026-11-29.mp3" length="6409029" type="audio/mpeg"/>
@@ -295,15 +305,6 @@
     <guid isPermaLink="false">sports-2026-10-17</guid>
     <pubDate>Sat, 17 Oct 2026 07:08:19 GMT</pubDate>
     <itunes:duration>512</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Fri 16 Oct: the day in sport</title>
-    <description></description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-16/episode-2026-10-16.mp3" length="6332125" type="audio/mpeg"/>
-    <guid isPermaLink="false">sports-2026-10-16</guid>
-    <pubDate>Fri, 16 Oct 2026 07:23:54 GMT</pubDate>
-    <itunes:duration>396</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
