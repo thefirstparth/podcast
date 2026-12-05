@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Sat 5 Dec: Al Nassr 1-0 Al Qadsiah</title>
+    <description>Al Nassr 1-0 Al Qadsiah. Athletic Club's tactical plan to stop Jose Mourinho's Real Madrid in La Liga clash - report. Endrick asks to leave Real Madrid in January as AC Milan close in. Jadeja ahead of Axar; Samson dropped from T20Is and Rahul replaces Shreyas as vice-captain: Biggest takeaways from India's squad for Sri Lanka series. ‘What did Gavaskar and Shastri do?’: Kapil Dev expresses his displeasure at Gautam Gambhir’s controversial comments. &quot;BGT statistically the hardest series to win&quot;: Cummins puts Border-Gavaskar Trophy above Ashes in toughness ahead of 2027 India tour. Are we set for a McLaren vs Red Bull shootout in Abu Dhabi?. Norris beats Verstappen to top spot in Abu Dhabi FP2</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-05/episode-2026-12-05.mp3" length="6402759" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-05/episode-2026-12-05.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 06:27:15 GMT</pubDate>
+    <itunes:duration>400</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Fri 4 Dec: Real Sociedad 0-4 Real Madrid</title>
     <description>Real Sociedad 0-4 Real Madrid. Endrick Pushing to Flee Real Madrid and Join Milan. Endrick chooses Milan but Real Madrid stand in the way. Endrick asks to leave Real Madrid - Friday's gossip. Wanindu Hasaranga, Pathum Nissanka return as Sri Lanka name squads for ODI and T20I series vs India. 'Tried to ruin KL Rahul's career': Ex-India captain tears into Gautam Gambhir. Abu Dhabi Grand Prix: Max Verstappen sets ominous marker in FP1. Max Verstappen expecting second child as Lewis Hamilton demands 'rescue mission' – RacingNews365 Review</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-04/episode-2026-12-04.mp3" length="5701006" type="audio/mpeg"/>
@@ -295,16 +305,6 @@
     <guid isPermaLink="false">sports-2026-10-21</guid>
     <pubDate>Wed, 21 Oct 2026 12:46:30 GMT</pubDate>
     <itunes:duration>492</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Tue 20 Oct: Barcelona face ultimate test: PSG and Real Madrid await Hansi Flick’s flying side</title>
-    <description>Barcelona face ultimate test: PSG and Real Madrid await Hansi Flick’s flying side. José Mourinho’s big Arda Güler decision changes everything for Real Madrid. Real Madrid’s Diomande starting to shine ahead of Leipzig reunion. Are Real Madrid better without Vinicius Junior?. Former India spinner Ramesh Powar appointed to senior men’s cricket selection committee. Ravi Shastri gives blunt advice to Rishabh Pant amid India's ODI World Cup plans. He walked nearly 2,400 km to meet his favourite cricketer, Hardik Pandya: Meet Ravi Kumar Rawat, the fan. What Red Bull needs to pass McLaren at the United States Grand Prix</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-20/episode-2026-10-20.mp3" length="7423417" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-20/episode-2026-10-20.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-10-20</guid>
-    <pubDate>Tue, 20 Oct 2026 07:13:49 GMT</pubDate>
-    <itunes:duration>464</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
