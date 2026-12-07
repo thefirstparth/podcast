@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Mon 7 Dec: Athletic Club 1-1 Real Madrid</title>
+    <description>Athletic Club 1-1 Real Madrid. Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026 race: Max Verstappen won. ‘Maybe La Liga was over before it even started’ - Jose Mourinho talks title race after Real Madrid slip eight points behind Barcelona. Real Madrid drop more points in Spain. Jose Mourinho: “It's usually a red card when it involves Real Madrid”. Real Madrid keeping a close eye on club legend Cristiano Ronaldo's son - report. Neymar, Ronaldo and Shubman Gill: Abu Dhabi GP serves up a blockbuster sporting crossover. 'BCCI has to sit down with Gautam Gambhir': Zaheer Abbas</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-07/episode-2026-12-07.mp3" length="6115621" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-07/episode-2026-12-07.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 06:49:47 GMT</pubDate>
+    <itunes:duration>382</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Sun 6 Dec: Athletic Club v Real Madrid, this evening</title>
     <description>Three talking points ahead of Athletic Club vs Real Madrid. Athletic Club manager expresses admiration for Mourinho ahead of Real Madrid clash: 'He's an exceptional coach'. Sunday's La Liga predictions including Athletic Bilbao vs Real Madrid, Atletico Madrid vs Real Betis. VVS Laxman's golden touch: Former India cricketer wins Mentor of the Year at TOISA 2026. Winners and losers from India's white-ball squads for Sri Lanka series. 'Very demeaning': Azharuddin hits out at Gautam Gambhir over 'NRI' remark. 'A few more years': Jadeja's big hint after India recall amid retirement questions. Helmut Marko the target of brutal Hamilton dig after Red Bull 'got rid of the old guy'</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-06/episode-2026-12-06.mp3" length="4679932" type="audio/mpeg"/>
@@ -295,16 +305,6 @@
     <guid isPermaLink="false">sports-2026-10-24</guid>
     <pubDate>Sat, 24 Oct 2026 08:55:21 GMT</pubDate>
     <itunes:duration>412</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Thu 22 Oct: Real Madrid 4-1 RB Leipzig</title>
-    <description>Real Madrid 4-1 RB Leipzig. Regular Season: Los Angeles Lakers 127-105 Golden State Warriors. Trent Alexander-Arnold's Real Madrid adventure is not working out. Jarell Quansah keeps counsel on future amid Liverpool, Arsenal and Real Madrid interest. Real Madrid or Barcelona? Jurgen Klopp chooses 'the better' side for El Clasico as Germany boss admits he DISLIKED Blancos stars. Real Madrid - Mourinho défend Vinicius : “Je suis satisfait de sa performance”. Virtual Eye’s ‘Sonic’ technology approved for India tour. Jetlagged India brace for New Zealand challenge</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-22/episode-2026-10-22.mp3" length="5485340" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-22/episode-2026-10-22.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-10-22</guid>
-    <pubDate>Thu, 22 Oct 2026 10:32:47 GMT</pubDate>
-    <itunes:duration>343</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
