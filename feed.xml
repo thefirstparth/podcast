@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Tue 8 Dec: Regular Season: New Orleans Pelicans 119-120 Golden State Warriors</title>
+    <description>Regular Season: New Orleans Pelicans 119-120 Golden State Warriors. Will Kylian Mbappe play in the Real Madrid vs Arsenal UCL match? — latest injury update. Former Real Madrid duo Mesut Ozil and Cristiano Ronaldo reunite in Doha as Al Nassr captain closes in on 1,000 career goals. David Raya hoping Declan Rice can go one better than free-kick double against Real Madrid. Real Madrid willing to sacrifice superstar forward for dream signing. 'Cricket takes us to places': Sooryavanshi meets India Home Minister Amit Shah, reveals advice. Vinod Kambli health update: Doctor shares major news about former India cricketer. “Anyone Can Ask Me”: Ravi Shastri Schools Gautam Gambhir On Dealing With Critics</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-08/episode-2026-12-08.mp3" length="6470469" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-08/episode-2026-12-08.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 07:42:26 GMT</pubDate>
+    <itunes:duration>404</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Mon 7 Dec: Athletic Club 1-1 Real Madrid</title>
     <description>Athletic Club 1-1 Real Madrid. Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026 race: Max Verstappen won. ‘Maybe La Liga was over before it even started’ - Jose Mourinho talks title race after Real Madrid slip eight points behind Barcelona. Real Madrid drop more points in Spain. Jose Mourinho: “It's usually a red card when it involves Real Madrid”. Real Madrid keeping a close eye on club legend Cristiano Ronaldo's son - report. Neymar, Ronaldo and Shubman Gill: Abu Dhabi GP serves up a blockbuster sporting crossover. 'BCCI has to sit down with Gautam Gambhir': Zaheer Abbas</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-07/episode-2026-12-07.mp3" length="6115621" type="audio/mpeg"/>
@@ -295,16 +305,6 @@
     <guid isPermaLink="false">sports-2026-10-25</guid>
     <pubDate>Sun, 25 Oct 2026 08:51:19 GMT</pubDate>
     <itunes:duration>517</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Sat 24 Oct: Regular Season: Golden State Warriors 108-111 Memphis Grizzlies</title>
-    <description>Regular Season: Golden State Warriors 108-111 Memphis Grizzlies. Jose Mourinho's Barcelona years: When Real Madrid's manager was loved at the Camp Nou. Jose Mourinho's start at Real Madrid: Iron-fist or easy-going?. La Liga Chief Javier Tebas Faces Potential Punishment for Real Madrid Nazi Comparison. Harry Brook breaks Shubman Gill's world record with 114-ball double ton. &quot;Never Chased This Indian Jersey&quot;: Bhuvneshwar Kumar On His Team India Comeback. Norris and Verstappen reveal toll F1 cars are taking on their spines in Austin. Max Verstappen reveals spine scan findings amid COTA bumps concerns</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-24/episode-2026-10-24.mp3" length="6595857" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-24/episode-2026-10-24.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-10-24</guid>
-    <pubDate>Sat, 24 Oct 2026 08:55:21 GMT</pubDate>
-    <itunes:duration>412</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
