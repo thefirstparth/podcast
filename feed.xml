@@ -12,13 +12,23 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Wed 9 Dec: Arsenal v Real Madrid, late tonight</title>
+    <description>Kylian Mbappe injury: Real Madrid doubt for Arsenal clash. Mourinho talks Mbappe, Vinicius, Bernardo, Camavinga, Arteta ahead of Arsenal vs Real Madrid. 'Score 600 runs': Sanju Samson gets massive IPL 2027 target to revive India T20I hopes. 'A few thousand Vaibhav Sooryavanshis sitting in India': Lalit Modi says IPL can do without.... No BGT Advantage For India Despite Sandpapergate Scrutiny: 'Every Team Has Some Controversy Around'. “Nothing to worry about”: Fonseca pulls out of São Paulo exhibition against Alcaraz with left knee problem. &quot;The Same Level As The Big Three&quot;- Tomas Martin Etcheverry Heaps Praise On Alcaraz And Sinner. Novak Djokovic to make Open-era record 22nd Australian Open appearance</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-09/episode-2026-12-09.mp3" length="4394047" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-09/episode-2026-12-09.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 06:34:56 GMT</pubDate>
+    <itunes:duration>275</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Tue 8 Dec: Regular Season: New Orleans Pelicans 119-120 Golden State Warriors</title>
-    <description>Regular Season: New Orleans Pelicans 119-120 Golden State Warriors. Will Kylian Mbappe play in the Real Madrid vs Arsenal UCL match? — latest injury update. Former Real Madrid duo Mesut Ozil and Cristiano Ronaldo reunite in Doha as Al Nassr captain closes in on 1,000 career goals. David Raya hoping Declan Rice can go one better than free-kick double against Real Madrid. Real Madrid willing to sacrifice superstar forward for dream signing. 'Cricket takes us to places': Sooryavanshi meets India Home Minister Amit Shah, reveals advice. Vinod Kambli health update: Doctor shares major news about former India cricketer. “Anyone Can Ask Me”: Ravi Shastri Schools Gautam Gambhir On Dealing With Critics</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-08/episode-2026-12-08.mp3" length="6470469" type="audio/mpeg"/>
+    <description>Regular Season: New Orleans Pelicans 119-120 Golden State Warriors. Will Kylian Mbappe play in the Real Madrid vs Arsenal UCL match? — latest injury update. Why Kylian Mbappe missed Real Madrid training before Arsenal clash. Former Real Madrid duo Mesut Ozil and Cristiano Ronaldo reunite in Doha as Al Nassr captain closes in on 1,000 career goals. David Raya hoping Declan Rice can go one better than free-kick double against Real Madrid. 'Cricket takes us to places': Sooryavanshi meets India Home Minister Amit Shah, reveals advice. Vinod Kambli health update: Doctor shares major news about former India cricketer. He has to score 600 runs: Ashwin sets out Sanju Samson's route back into India's T20I team</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-08/episode-2026-12-08.mp3" length="6496382" type="audio/mpeg"/>
     <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-08/episode-2026-12-08.vtt" type="text/vtt" language="en"/>
     <guid isPermaLink="false">sports-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 07:42:26 GMT</pubDate>
-    <itunes:duration>404</itunes:duration>
+    <pubDate>Tue, 08 Dec 2026 08:35:57 GMT</pubDate>
+    <itunes:duration>406</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
@@ -295,16 +305,6 @@
     <guid isPermaLink="false">sports-2026-10-27</guid>
     <pubDate>Tue, 27 Oct 2026 09:48:02 GMT</pubDate>
     <itunes:duration>432</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Sun 25 Oct: 2nd T20I v New Zealand, Christchurch: India won by 4 wkts</title>
-    <description>2nd T20I v New Zealand, Christchurch: India won by 4 wkts. BNP Paribas Fortis European Open, Semifinal: Tallon Griekspoor (NED) bt (3) Francisco Cerundolo (ARG) 2-6 6-3 7-6 (7-4). BNP Paribas Fortis European Open, Semifinal: Jan-Lennard Struff (GER) bt (1) Arthur Fils (FRA) 6-4 6-7 (7-9) 7-6 (7-5). Almaty Open, Semifinal: Nikoloz Basilashvili (GEO) bt (7) Stefanos Tsitsipas (GRE) 6-4 6-7 (5-7) 6-3. Almaty Open, Semifinal: (1) Daniil Medvedev (RUS) bt (3) Alexander Bublik (KAZ) 6-3 ret. Regular Season: Phoenix Suns 131-122 Golden State Warriors. Three talking points ahead of Barcelona vs Real Madrid. Confirmed: Real Madrid squad list to face Barcelona in El Clasico</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-25/episode-2026-10-25.mp3" length="8266022" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-25/episode-2026-10-25.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-10-25</guid>
-    <pubDate>Sun, 25 Oct 2026 08:51:19 GMT</pubDate>
-    <itunes:duration>517</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
