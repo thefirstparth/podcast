@@ -12,13 +12,22 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Fri 11 Dec: Regular Season: Golden State Warriors 142-117 Denver Nuggets</title>
+    <description>Regular Season: Golden State Warriors 142-117 Denver Nuggets. Is Mbappe v Yamal the new Messi v Ronaldo?. Sergio Perez reveals retirement plan as Aston Martin announce new boss - RacingNews365 Review. Luis Figo Picks Yamal And Diomande For Messi &amp; Ronaldo’s Empty Throne. Confirmed: Kylian Mbappe named UEFA Champions League Player of the Week. BCCI warns Gautam Gambhir over controversial remarks, urges India coach to avoid further public exchanges. Ravindra Jadeja returns: What his inclusion in India's Sri Lanka ODI squad means. 'No point keeping him in garage': Brett Lee's strong message to India over Siraj</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-11/episode-2026-12-11.mp3" length="7578896" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-11/episode-2026-12-11.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 11:38:45 GMT</pubDate>
+    <itunes:duration>474</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Thu 10 Dec: Arsenal 2-4 Real Madrid</title>
-    <description>Arsenal 2-4 Real Madrid. Vaibhav Sooryavanshi makes global top 10, joins Lionel Messi, Erling Haaland, and Kylian Mbappe in Google. Strange scene: Real Madrid leave their star behind in London!. Real Madrid Secure Their Place in the Champions League Knockout Phase. Shubman Gill eyes massive ODI record as India prepare for Sri Lanka series. BBL Set for Historic India Debut as Perth Scorchers Face Melbourne Renegades in Chennai. Vaibhav Sooryavanshi is most searched person in India on Google for second consecutive year. Big Bash League: It’s a short trip, but we need to embrace what India brings, says Ronchi</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-10/episode-2026-12-10.mp3" length="7343167" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-10/episode-2026-12-10.vtt" type="text/vtt" language="en"/>
+    <description>Arsenal 2-4 Real Madrid. Vaibhav Sooryavanshi makes global top 10, joins Lionel Messi, Erling Haaland, and Kylian Mbappe in Google. Real Madrid Secure Their Place in the Champions League Knockout Phase. Real Madrid can face Barcelona in the Champions League final this season - here's how. Strange scene: Real Madrid leave their star behind in London!. Shubman Gill eyes massive ODI record as India prepare for Sri Lanka series. BBL Set for Historic India Debut as Perth Scorchers Face Melbourne Renegades in Chennai. 'ICC and ACC are reaping the benefits': Ex-Pakistan captain on India-Pakistan bilateral deadlock</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-10/episode-2026-12-10.mp3" length="8303220" type="audio/mpeg"/>
     <guid isPermaLink="false">sports-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 10:26:05 GMT</pubDate>
-    <itunes:duration>459</itunes:duration>
+    <pubDate>Thu, 10 Dec 2026 11:46:29 GMT</pubDate>
+    <itunes:duration>519</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
@@ -297,15 +306,6 @@
     <guid isPermaLink="false">sports-2026-10-29</guid>
     <pubDate>Thu, 29 Oct 2026 11:34:20 GMT</pubDate>
     <itunes:duration>510</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Wed 28 Oct: Erste Bank Open, Round 1: (2) Carlos Alcaraz (ESP) bt Karen Khachanov (RUS) 6-4 7-6 (7-5)</title>
-    <description>Erste Bank Open, Round 1: (2) Carlos Alcaraz (ESP) bt Karen Khachanov (RUS) 6-4 7-6 (7-5). 3rd T20I v New Zealand, Wellington: India won by 6 wkts. Real Madrid striker Kylian Mbappe apologizes after Mao meme comments amid growing backlash in China. Real Madrid face potential financial losses as Mbappe's China controversy threatens club revenues. Kylian Mbappé’s China crisis shows how sensitive Mao’s legacy remains. Yan Diomande proved Vinicius Junior should no longer be a Real Madrid starter. India series drive record CA revenue, two-day Ashes Tests burn A$20m hole in finances. Abhishek Sharma scripts history, breaks Rohit Sharma's all-time world record</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-28/episode-2026-10-28.mp3" length="8789725" type="audio/mpeg"/>
-    <guid isPermaLink="false">sports-2026-10-28</guid>
-    <pubDate>Wed, 28 Oct 2026 10:57:27 GMT</pubDate>
-    <itunes:duration>549</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
