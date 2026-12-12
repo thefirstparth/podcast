@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Sat 12 Dec: India, 1st ODI v Sri Lanka, tomorrow afternoon</title>
+    <description>Former Real Madrid star explains why he rejected Barcelona in 2014: ‘People will say it wasn’t true…’. Mourinho talks Vinicius, Camavinga, Bernardo, Tchouameni, Gimenez ahead of Real Madrid vs Osasuna. Saudi Arabia in the picture: Real Madrid star eyes Premier League exit. Kohli chases history as Sachin, Ponting and Bradman records come into sight. Rohit Sharma at No.4, Ashish Nehra over Mohammed Shami: Shubman Gill names his all-time India ODI XI. Max Verstappen takes fresh shot at F1 rival George Russell with Kimi Antonelli title reference. Red Bull retains third in F1 standings as McLaren's right of review is rejected. Max Verstappen the ‘best driver in the world' as former rival sets new challenge</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-12/episode-2026-12-12.mp3" length="4857982" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-12/episode-2026-12-12.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 11:45:28 GMT</pubDate>
+    <itunes:duration>304</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Fri 11 Dec: Regular Season: Golden State Warriors 142-117 Denver Nuggets</title>
     <description>Regular Season: Golden State Warriors 142-117 Denver Nuggets. Is Mbappe v Yamal the new Messi v Ronaldo?. Sergio Perez reveals retirement plan as Aston Martin announce new boss - RacingNews365 Review. Luis Figo Picks Yamal And Diomande For Messi &amp; Ronaldo’s Empty Throne. Confirmed: Kylian Mbappe named UEFA Champions League Player of the Week. BCCI warns Gautam Gambhir over controversial remarks, urges India coach to avoid further public exchanges. Ravindra Jadeja returns: What his inclusion in India's Sri Lanka ODI squad means. 'No point keeping him in garage': Brett Lee's strong message to India over Siraj</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-11/episode-2026-12-11.mp3" length="7578896" type="audio/mpeg"/>
@@ -296,16 +306,6 @@
     <guid isPermaLink="false">sports-2026-11-01</guid>
     <pubDate>Sun, 01 Nov 2026 11:49:05 GMT</pubDate>
     <itunes:duration>468</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Thu 29 Oct: Swiss Indoors Basel, Round 1: (4) Novak Djokovic (SER) bt Ugo Humbert (FRA) 4-6 6-3 6-4</title>
-    <description>Swiss Indoors Basel, Round 1: (4) Novak Djokovic (SER) bt Ugo Humbert (FRA) 4-6 6-3 6-4. Regular Season: Minnesota Timberwolves 114-119 Golden State Warriors. Madrid Daily: Club apologizes over Mbappé comments as China broadcast dispute continues. Sergio Perez signs F1 contract extension with Cadillac through 2029. China deems Real Madrid's apology insufficient over Mbappe's statement and delivers firm response. ‘He still has a lot to prove’: Waqar Younis makes bold claim on Jasprit Bumrah. Shubman Gill flaunts Temple wearable in India training ahead of New Zealand ODIs. Abhishek Sharma topples Ishan Kishan to become world No. 1 batter in T20I rankings</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-29/episode-2026-10-29.mp3" length="8162786" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-10-29/episode-2026-10-29.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-10-29</guid>
-    <pubDate>Thu, 29 Oct 2026 11:34:20 GMT</pubDate>
-    <itunes:duration>510</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
