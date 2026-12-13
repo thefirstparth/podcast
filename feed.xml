@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Sun 13 Dec: Next Gen ATP Finals, Semifinal: (1) Martin Landaluce (ESP) bt (3) Rei Sakamoto (JPN) 4-0 3-4 (4-7) 4-2 4-3 (7-4)</title>
+    <description>Next Gen ATP Finals, Semifinal: (1) Martin Landaluce (ESP) bt (3) Rei Sakamoto (JPN) 4-0 3-4 (4-7) 4-2 4-3 (7-4). Next Gen ATP Finals, Semifinal: (5) Darwin Blanch (USA) bt (6) Jan Kumstat (CZE) 1-4 4-1 4-3 (9-7) 4-2. Regular Season: Cleveland Cavaliers 106-116 Golden State Warriors. Al Nassr 2-1 Al Shabab. Bernardo, Vinicius start in a 4-2-3-1: How Real Madrid can line up against Osasuna. Three talking points ahead of Real Madrid vs Osasuna. Real Madrid superstar's close circle begin convincing him to leave the club. Harry Kane Credits Jose Mourinho For Reaching Messi, Ronaldo Level</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-13/episode-2026-12-13.mp3" length="7075256" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-13/episode-2026-12-13.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-13</guid>
+    <pubDate>Sun, 13 Dec 2026 09:33:43 GMT</pubDate>
+    <itunes:duration>442</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Sat 12 Dec: India, 1st ODI v Sri Lanka, tomorrow afternoon</title>
     <description>Former Real Madrid star explains why he rejected Barcelona in 2014: ‘People will say it wasn’t true…’. Mourinho talks Vinicius, Camavinga, Bernardo, Tchouameni, Gimenez ahead of Real Madrid vs Osasuna. Saudi Arabia in the picture: Real Madrid star eyes Premier League exit. Kohli chases history as Sachin, Ponting and Bradman records come into sight. Rohit Sharma at No.4, Ashish Nehra over Mohammed Shami: Shubman Gill names his all-time India ODI XI. Max Verstappen takes fresh shot at F1 rival George Russell with Kimi Antonelli title reference. Red Bull retains third in F1 standings as McLaren's right of review is rejected. Max Verstappen the ‘best driver in the world' as former rival sets new challenge</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-12/episode-2026-12-12.mp3" length="4857982" type="audio/mpeg"/>
@@ -296,16 +306,6 @@
     <guid isPermaLink="false">sports-2026-11-04</guid>
     <pubDate>Wed, 04 Nov 2026 13:22:40 GMT</pubDate>
     <itunes:duration>521</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Sun 1 Nov: Erste Bank Open, Semifinal: (2) Carlos Alcaraz (ESP) bt (3) Daniil Medvedev (RUS) 6-4 7-6 (7-2)</title>
-    <description>Erste Bank Open, Semifinal: (2) Carlos Alcaraz (ESP) bt (3) Daniil Medvedev (RUS) 6-4 7-6 (7-2). Group C v United Arab Emirates, Mong Kok: United Arab Emirates won by 6 wkts. 11th/12th Bowl, Play-off v Bangladesh, Mong Kok: India won by 5 wkts. Group C v Pakistan, Mong Kok: Pakistan won by 4 wkts. Erste Bank Open, Round 2: (2) Carlos Alcaraz (ESP) bt Nikoloz Basilashvili (GEO) 6-1 7-6 (13-11). Erste Bank Open, Quarterfinal: (2) Carlos Alcaraz (ESP) bt (7) Tommy Paul (USA) 6-4 7-6 (7-2). Erste Bank Open, Semifinal: (5) Alex de Minaur (AUS) bt (1) Alexander Zverev (GER) 6-4 1-6 7-6 (7-4). Swiss Indoors Basel, Semifinal: Valentin Vacherot (MON) bt (6) Taylor Fritz (USA) 7-6 (7-5) 6-3</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-01/episode-2026-11-01.mp3" length="7488200" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-01/episode-2026-11-01.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-01</guid>
-    <pubDate>Sun, 01 Nov 2026 11:49:05 GMT</pubDate>
-    <itunes:duration>468</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
