@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Mon 14 Dec: Real Madrid 5-0 Osasuna</title>
+    <description>Real Madrid 5-0 Osasuna. 1st ODI v Sri Lanka, Visakhapatnam: Sri Lanka won by 6 wkts. Next Gen ATP Finals, Final: (1) Martin Landaluce (ESP) bt (5) Darwin Blanch (USA) 4-0 4-2 3-4 (4-7) 4-2. Kane Credits Mourinho For Helping Him Reach Messi, Ronaldo Level. “A corrupt league”: what has sparked Real Madrid TV’s fury this time?. Real Madrid, Trent Alexander-Arnold Solidify Position on January Transfer—Report. 'Possible because of so-called captain': Rahane hits back at Gambhir over Kohli. After Gambhir outburst, BCCI issues media advisory to Team India</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-14/episode-2026-12-14.mp3" length="8591612" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-14/episode-2026-12-14.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 10:02:05 GMT</pubDate>
+    <itunes:duration>537</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Sun 13 Dec: Next Gen ATP Finals, Semifinal: (1) Martin Landaluce (ESP) bt (3) Rei Sakamoto (JPN) 4-0 3-4 (4-7) 4-2 4-3 (7-4)</title>
     <description>Next Gen ATP Finals, Semifinal: (1) Martin Landaluce (ESP) bt (3) Rei Sakamoto (JPN) 4-0 3-4 (4-7) 4-2 4-3 (7-4). Next Gen ATP Finals, Semifinal: (5) Darwin Blanch (USA) bt (6) Jan Kumstat (CZE) 1-4 4-1 4-3 (9-7) 4-2. Regular Season: Cleveland Cavaliers 106-116 Golden State Warriors. Al Nassr 2-1 Al Shabab. Bernardo, Vinicius start in a 4-2-3-1: How Real Madrid can line up against Osasuna. Three talking points ahead of Real Madrid vs Osasuna. Real Madrid superstar's close circle begin convincing him to leave the club. Harry Kane Credits Jose Mourinho For Reaching Messi, Ronaldo Level</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-13/episode-2026-12-13.mp3" length="7075256" type="audio/mpeg"/>
@@ -296,16 +306,6 @@
     <guid isPermaLink="false">sports-2026-11-07</guid>
     <pubDate>Sat, 07 Nov 2026 11:40:34 GMT</pubDate>
     <itunes:duration>533</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Wed 4 Nov: 1st ODI v New Zealand, Auckland: India won by 5 wkts · 2nd inns reduced to 32 overs · DLS Target 143</title>
-    <description>1st ODI v New Zealand, Auckland: India won by 5 wkts · 2nd inns reduced to 32 overs · DLS Target 143. Racing Santander 0-3 Real Madrid. Mexico City Grand Prix race: Max Verstappen won from grid P5. Rolex Paris Masters, Round 1: (10) Novak Djokovic (SER) bt Valentin Vacherot (MON) 6-7 (5-7) 7-5 6-1. Regular Season: Golden State Warriors 124-112 LA Clippers. Regular Season: Golden State Warriors 116-113 Phoenix Suns. Rafael Nadal to join Real Madrid's board of directors. PSG, Aston Villa, Liverpool, Real Madrid and Betis: The Champions League's flawless five</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-04/episode-2026-11-04.mp3" length="8332896" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-04/episode-2026-11-04.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-04</guid>
-    <pubDate>Wed, 04 Nov 2026 13:22:40 GMT</pubDate>
-    <itunes:duration>521</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
