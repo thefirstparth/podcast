@@ -38,7 +38,7 @@
    "Carlos Espí",
    "Yan Diomande"
   ],
-  "as_of": "2026-12-13T09:26:31.126Z"
+  "as_of": "2026-12-14T09:50:38.163Z"
  },
  "Golden State Warriors": {
   "names": [
@@ -61,7 +61,7 @@
    "Gui Santos",
    "Brandon Williams"
   ],
-  "as_of": "2026-12-13T09:26:31.126Z"
+  "as_of": "2026-12-14T09:50:38.163Z"
  },
  "Barcelona": {
   "names": [
@@ -101,7 +101,7 @@
    "Hamza Abdelkarim",
    "Òscar Gistau"
   ],
-  "as_of": "2026-12-13T09:26:31.126Z"
+  "as_of": "2026-12-14T09:50:38.163Z"
  },
  "Men's tennis": {
   "names": [
@@ -236,8 +236,8 @@
    "Nicolas Mejia",
    "Tristan Schoolkate",
    "Shintaro Mochizuki",
-   "Max Alcala Gurri",
    "Nikolas Sanchez Izquierdo",
+   "Max Alcala Gurri",
    "Stefanos Sakellaridis",
    "Moise Kouame",
    "Gustavo Heide",
@@ -256,7 +256,7 @@
    "Vilius Gaubas",
    "Darwin Blanch"
   ],
-  "as_of": "2026-12-13T09:26:31.126Z"
+  "as_of": "2026-12-14T09:50:38.163Z"
  },
  "WTA": {
   "names": [
@@ -303,18 +303,17 @@
    "Ashlyn Krueger",
    "Daria Snigur",
    "Magda Linette",
-   "Cristina Bucsa",
    "Hailey Baptiste",
    "Katerina Siniakova",
    "Kimberly Birrell",
+   "Cristina Bucsa",
    "Barbora Krejcikova",
    "Katie Boulter",
-   "Sonay Kartal",
    "Magdalena Frech",
+   "Sonay Kartal",
    "Karolina Pliskova",
    "Lilli Tagger",
    "Yuliia Starodubtseva",
-   "Anhelina Kalinina",
    "Paula Badosa",
    "Clara Tauson",
    "Alycia Parks",
@@ -325,6 +324,7 @@
    "Lanlana Tararudee",
    "Catherine McNally",
    "Tatjana Maria",
+   "Anhelina Kalinina",
    "Claire Liu",
    "Elena-Gabriela Ruse",
    "Camila Osorio",
@@ -342,8 +342,8 @@
    "Katie Volynets",
    "Jaqueline Cristian",
    "Wang Xiyu",
-   "Antonia Ruzic",
    "Alina Charaeva",
+   "Antonia Ruzic",
    "Tereza Valentova",
    "Harriet Dart",
    "Polina Kudermetova",
@@ -355,12 +355,12 @@
    "Darja Vidmanova",
    "Taylah Preston",
    "Zhang Shuai",
-   "Fiona Ferro",
    "Francesca Jones",
    "Anna Blinkova",
    "Anastasia Zakharova",
    "Dayana Yastremska",
    "Jessica Bouzas Maneiro",
+   "Fiona Ferro",
    "Leyre Romero Gormaz",
    "Panna Udvardy",
    "Solana Sierra",
@@ -391,7 +391,6 @@
    "Elizara Yaneva",
    "Julia Riera",
    "Lucia Bronzetti",
-   "Elsa Jacquemot",
    "Marina Bassols Ribera",
    "Rebeka Masarova",
    "Guiomar Maristany Zuleta De Reales",
@@ -409,8 +408,9 @@
    "Shi Han",
    "Emerson Jones",
    "Veronika Erjavec",
-   "Tamara Zidansek"
+   "Tamara Zidansek",
+   "Elsa Jacquemot"
   ],
-  "as_of": "2026-12-13T09:26:31.126Z"
+  "as_of": "2026-12-14T09:50:38.163Z"
  }
 }
