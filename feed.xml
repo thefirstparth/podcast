@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Wed 16 Dec: Real Ávila v Real Madrid, late tomorrow night</title>
+    <description>Ronaldo, Mbappe and Yamal to attend Globe Soccer Awards in Dubai. Confirmed: Real Madrid finish second behind Barcelona in La Liga TV rights revenue for 2025-26. Nico Paz: 'Best choice to stay at Como' amid interest from Real Madrid and Inter. A statistical look at how Jose Mourinho has fared in Copa del Rey with Real Madrid. Sri Lanka bowl in bid to clinch series; India include Siraj and Washington. 250 international matches! KL Rahul joins Virat Kohli, Rohit Sharma in elite list of Indian greats. Max Verstappen’s former race engineer Gianpiero Lambiase to join McLaren in July 2027. Max Verstappen shows up at mysterious Mercedes DTM test</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-16/episode-2026-12-16.mp3" length="7535011" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-16/episode-2026-12-16.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 09:57:28 GMT</pubDate>
+    <itunes:duration>471</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Tue 15 Dec: Regular Season: Memphis Grizzlies 135-129 Golden State Warriors</title>
     <description>Regular Season: Memphis Grizzlies 135-129 Golden State Warriors. Notable return ends Real Madrid's injury woes. Chelsea scout Como star Ramon as Real Madrid buy-back fee revealed. Registrations now open for the 10th Solidarity Race of the Real Madrid Foundation. Mohammed Siraj ‘world-class bowler’, in running to play 2nd ODI against Sri Lanka: India bowling coach Morne Morkel. Ex-India star slams Gautam Gambhir for outburst, makes brutal Greg Chappell comparison. India's bowling combination in disarray ahead of 2027 ODI World Cup. Fernando Alonso explains no Max Verstappen advice for Daytona debut</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-15/episode-2026-12-15.mp3" length="6891772" type="audio/mpeg"/>
@@ -297,16 +307,6 @@
     <guid isPermaLink="false">sports-2026-11-09</guid>
     <pubDate>Mon, 09 Nov 2026 13:50:14 GMT</pubDate>
     <itunes:duration>393</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Sun 8 Nov: Rolex Paris Masters, Semifinal: (2) Carlos Alcaraz (ESP) bt Casper Ruud (NOR) 6-4 6-4</title>
-    <description>Rolex Paris Masters, Semifinal: (2) Carlos Alcaraz (ESP) bt Casper Ruud (NOR) 6-4 6-4. Valencia 0-3 Real Madrid. Rolex Paris Masters, Semifinal: (3) Ben Shelton (USA) bt Luca Van Assche (FRA) 5-7 6-3 6-4. Regular Season: Golden State Warriors 126-119 Orlando Magic. Bernardo Silva succeeds Ronaldo as Portugal captain. Mourinho does what others could not: what has changed at Real Madrid?. Real Madrid Faces Scrutiny Over Tunnel Incident as Accounts Clash on Jude Bellingham and Antonio Rüdiger Involvement. Who is Arjun Rajput? Batter who came to India's rescue vs Pakistan in U19 Asia Cup</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-08/episode-2026-11-08.mp3" length="7884426" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-08/episode-2026-11-08.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-08</guid>
-    <pubDate>Sun, 08 Nov 2026 11:55:40 GMT</pubDate>
-    <itunes:duration>493</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
