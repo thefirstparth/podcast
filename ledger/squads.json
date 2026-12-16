@@ -29,16 +29,16 @@
    "Thiago Pitarch",
    "Sergio Martínez",
    "Jorge Cestero",
-   "Alexis Ciria",
    "Kylian Mbappé",
    "Vinícius Júnior",
    "Rodrygo",
    "Endrick",
    "Daniel Yañez",
    "Carlos Espí",
-   "Yan Diomande"
+   "Yan Diomande",
+   "Alexis Ciria"
   ],
-  "as_of": "2026-12-15T15:55:51.260Z"
+  "as_of": "2026-12-16T09:42:27.430Z"
  },
  "Golden State Warriors": {
   "names": [
@@ -61,7 +61,7 @@
    "Gui Santos",
    "Brandon Williams"
   ],
-  "as_of": "2026-12-15T15:55:51.260Z"
+  "as_of": "2026-12-16T09:42:27.430Z"
  },
  "Barcelona": {
   "names": [
@@ -101,7 +101,7 @@
    "Hamza Abdelkarim",
    "Òscar Gistau"
   ],
-  "as_of": "2026-12-15T15:55:51.260Z"
+  "as_of": "2026-12-16T09:42:27.430Z"
  },
  "Men's tennis": {
   "names": [
@@ -256,7 +256,7 @@
    "Vilius Gaubas",
    "Darwin Blanch"
   ],
-  "as_of": "2026-12-15T15:55:51.260Z"
+  "as_of": "2026-12-16T09:42:27.430Z"
  },
  "WTA": {
   "names": [
@@ -411,6 +411,6 @@
    "Tamara Zidansek",
    "Elsa Jacquemot"
   ],
-  "as_of": "2026-12-15T15:55:51.260Z"
+  "as_of": "2026-12-16T09:42:27.430Z"
  }
 }
