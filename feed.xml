@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Thu 17 Dec: 2nd ODI v Sri Lanka, Bengaluru: India won by 96 runs</title>
+    <description>2nd ODI v Sri Lanka, Bengaluru: India won by 96 runs. Regular Season: Indiana Pacers 129-106 Golden State Warriors. Al Fayha 2-4 Al Nassr. Mourinho discusses Endrick links to Milan and hits back at agent: ‘It’s simple’. Endrick's Agent Sparks Controversy With Real Madrid Manager José Mourinho. Injury ends Real Madrid player’s year, leaving Mourinho in a bind. Fan-owned clubs in India? Ranjit Bajaj’s Minerva becomes first football listing under Blockmaze’s CCM model. Lambiase admits he crossed the line with Verstappen in the one radio exchange he still regrets</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-17/episode-2026-12-17.mp3" length="8049936" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-17/episode-2026-12-17.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 04:57:36 GMT</pubDate>
+    <itunes:duration>503</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Wed 16 Dec: Real Ávila v Real Madrid, late tomorrow night</title>
     <description>Ronaldo, Mbappe and Yamal to attend Globe Soccer Awards in Dubai. Confirmed: Real Madrid finish second behind Barcelona in La Liga TV rights revenue for 2025-26. Nico Paz: 'Best choice to stay at Como' amid interest from Real Madrid and Inter. A statistical look at how Jose Mourinho has fared in Copa del Rey with Real Madrid. Sri Lanka bowl in bid to clinch series; India include Siraj and Washington. 250 international matches! KL Rahul joins Virat Kohli, Rohit Sharma in elite list of Indian greats. Max Verstappen’s former race engineer Gianpiero Lambiase to join McLaren in July 2027. Max Verstappen shows up at mysterious Mercedes DTM test</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-16/episode-2026-12-16.mp3" length="7535011" type="audio/mpeg"/>
@@ -297,16 +307,6 @@
     <guid isPermaLink="false">sports-2026-11-11</guid>
     <pubDate>Wed, 11 Nov 2026 12:43:04 GMT</pubDate>
     <itunes:duration>495</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Mon 9 Nov: Brazilian Grand Prix race: Max Verstappen P2 from grid P21</title>
-    <description>Brazilian Grand Prix race: Max Verstappen P2 from grid P21. Real Madrid wage bill for the 2026/27 season reaches a record €707 million. Angry Casillas pulls his two sons out of Real Madrid. Pictures: Real Madrid 125th anniversary kit leaked with historic crest and special gold patch. KL Rahul has never let the team down, says India batting coach Sitanshu Kotak. It was like looking in a mirror: Kane Williamson’s chat with Virat Kohli a day before announcing retirement. Hardik Pandya-Arshdeep Singh trade: What we know about Mumbai Indians-Punjab Kings IPL 2027 deal. Max Verstappen repeats Sao Paulo heroics as Lando Norris seals victory</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-09/episode-2026-11-09.mp3" length="6282806" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-09/episode-2026-11-09.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-09</guid>
-    <pubDate>Mon, 09 Nov 2026 13:50:14 GMT</pubDate>
-    <itunes:duration>393</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
