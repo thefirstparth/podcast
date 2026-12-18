@@ -16,6 +16,7 @@
    "Álvaro Carreras",
    "Mario Rivas",
    "Dean Huijsen",
+   "Oscar Naasei Oppong",
    "Raúl Asencio",
    "Joan Martínez",
    "Jesús Fortea",
@@ -36,9 +37,10 @@
    "Daniel Yañez",
    "Carlos Espí",
    "Yan Diomande",
+   "Ángel Carvajal",
    "Alexis Ciria"
   ],
-  "as_of": "2026-12-17T04:52:29.834Z"
+  "as_of": "2026-12-18T10:43:50.338Z"
  },
  "Golden State Warriors": {
   "names": [
@@ -61,7 +63,7 @@
    "Gui Santos",
    "Brandon Williams"
   ],
-  "as_of": "2026-12-17T04:52:29.834Z"
+  "as_of": "2026-12-18T10:43:50.338Z"
  },
  "Barcelona": {
   "names": [
@@ -101,7 +103,7 @@
    "Hamza Abdelkarim",
    "Òscar Gistau"
   ],
-  "as_of": "2026-12-17T04:52:29.834Z"
+  "as_of": "2026-12-18T10:43:50.338Z"
  },
  "Men's tennis": {
   "names": [
@@ -256,7 +258,7 @@
    "Vilius Gaubas",
    "Darwin Blanch"
   ],
-  "as_of": "2026-12-17T04:52:29.834Z"
+  "as_of": "2026-12-18T10:43:50.338Z"
  },
  "WTA": {
   "names": [
@@ -411,6 +413,6 @@
    "Tamara Zidansek",
    "Elsa Jacquemot"
   ],
-  "as_of": "2026-12-17T04:52:29.834Z"
+  "as_of": "2026-12-18T10:43:50.338Z"
  }
 }
