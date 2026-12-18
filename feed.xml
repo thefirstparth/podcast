@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Fri 18 Dec: Real Ávila 1-3 Real Madrid</title>
+    <description>Real Ávila 1-3 Real Madrid. Real Madrid's possible Copa del Rey Round of 16 opponents revealed. Endrick: “Mourinho is a great coach but I want to leave”. Real Madrid advances in Copa del Rey, Monaco seals top spot in Conference League. Shoaib Akhtar’s ‘request’ to Virat Kohli: India deserves another man with 100 hundreds. India vs Sri Lanka | Hosts eye another Ro-Ko show to stop visitor's push for a historic series victory. 'This behaviour is unacceptable': Akhtar urges India, Pak youngsters to respect game. Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-18/episode-2026-12-18.mp3" length="6083856" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-18/episode-2026-12-18.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 11:01:32 GMT</pubDate>
+    <itunes:duration>380</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Thu 17 Dec: 2nd ODI v Sri Lanka, Bengaluru: India won by 96 runs</title>
     <description>2nd ODI v Sri Lanka, Bengaluru: India won by 96 runs. Regular Season: Indiana Pacers 129-106 Golden State Warriors. Al Fayha 2-4 Al Nassr. Mourinho discusses Endrick links to Milan and hits back at agent: ‘It’s simple’. Endrick's Agent Sparks Controversy With Real Madrid Manager José Mourinho. Injury ends Real Madrid player’s year, leaving Mourinho in a bind. Fan-owned clubs in India? Ranjit Bajaj’s Minerva becomes first football listing under Blockmaze’s CCM model. Lambiase admits he crossed the line with Verstappen in the one radio exchange he still regrets</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-17/episode-2026-12-17.mp3" length="8049936" type="audio/mpeg"/>
@@ -297,16 +307,6 @@
     <guid isPermaLink="false">sports-2026-11-12</guid>
     <pubDate>Thu, 12 Nov 2026 15:10:10 GMT</pubDate>
     <itunes:duration>339</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Wed 11 Nov: 3rd ODI v New Zealand, Hamilton: Match abandoned due to rain (with toss)</title>
-    <description>3rd ODI v New Zealand, Hamilton: Match abandoned due to rain (with toss). Regular Season: Golden State Warriors 138-87 New Orleans Pelicans. Vinícius Jr sends message to Sudan boy who received prosthetic legs after BBC report sparks appeal. Real Madrid superstar forward set to miss Italy vs France through hamstring issue. Thibaut Courtois talks Mourinho, Bellingham, Xabi Alonso, Belgium: 'I think that's exactly what we need'. IPL 2027: MI and PBKS complete Hardik Pandya-Arshdeep Singh swap. Aaryavir Sehwag fulfils promise made to father as sparkling 160 powers India into U19 Asia Cup semi-final. Lee Fortis, curator involved in spat with Gambhir, leaves Surrey</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-11/episode-2026-11-11.mp3" length="7918280" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-11/episode-2026-11-11.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-11</guid>
-    <pubDate>Wed, 11 Nov 2026 12:43:04 GMT</pubDate>
-    <itunes:duration>495</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
