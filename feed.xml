@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Sat 19 Dec: Regular Season: Toronto Raptors 115-112 Golden State Warriors</title>
+    <description>Regular Season: Toronto Raptors 115-112 Golden State Warriors. Real Madrid to Pay Man Utd ‘Much Higher’ Fee Than Expected for JJ Gabriel. Real Madrid's new Endrick tensions: Exit talk annoys Mourinho, Milan's €80m interest. Virat Kohli offered to come play in PSL, team owner ready to send ‘official contract: ‘Will offer you $50 million for three years’. 'Don't change his game': Wasim Akram's advice to India coaches on Vaibhav Sooryavanshi. 'We are sportsmen, we have to build bridges': Wasim Akram on India-Pakistan hostility. Improving Sri Lanka eye big scalp of under-pressure India. Max Verstappen teases Gianpiero Lambiase over McLaren job title: ‘Dictator!’</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-19/episode-2026-12-19.mp3" length="5276359" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-19/episode-2026-12-19.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 10:24:30 GMT</pubDate>
+    <itunes:duration>330</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Fri 18 Dec: Real Ávila 1-3 Real Madrid</title>
     <description>Real Ávila 1-3 Real Madrid. Real Madrid's possible Copa del Rey Round of 16 opponents revealed. Endrick: “Mourinho is a great coach but I want to leave”. Real Madrid advances in Copa del Rey, Monaco seals top spot in Conference League. Shoaib Akhtar’s ‘request’ to Virat Kohli: India deserves another man with 100 hundreds. India vs Sri Lanka | Hosts eye another Ro-Ko show to stop visitor's push for a historic series victory. 'This behaviour is unacceptable': Akhtar urges India, Pak youngsters to respect game. Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-18/episode-2026-12-18.mp3" length="6083856" type="audio/mpeg"/>
@@ -297,16 +307,6 @@
     <guid isPermaLink="false">sports-2026-11-14</guid>
     <pubDate>Sat, 14 Nov 2026 12:38:58 GMT</pubDate>
     <itunes:duration>422</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Thu 12 Nov: Regular Season: Houston Rockets 115-108 Golden State Warriors</title>
-    <description>Regular Season: Houston Rockets 115-108 Golden State Warriors. VIDEO: Real Madrid's €125m signing Yan Diomande filmed handing money to young Ivory Coast fans. Real Madrid's Santiago Bernabeu emerges as potential host for 2027 Nations League final - report. Real Madrid still interested in Bayern Munich superstar; 2027 sale possible if renewal not agreed. Real Madrid retain Michael Olise interest. Brett Randell called up to New Zealand ODI squad for final two games against India. Rishabh Pant on his way to join India's Test squad in New Zealand. Punjab Kings Bring Hardik Pandya on Board in Blockbuster Trade</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-12/episode-2026-11-12.mp3" length="5423063" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-12/episode-2026-11-12.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-12</guid>
-    <pubDate>Thu, 12 Nov 2026 15:10:10 GMT</pubDate>
-    <itunes:duration>339</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
