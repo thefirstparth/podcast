@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Mon 21 Dec: Deportivo 0-3 Real Madrid</title>
+    <description>Deportivo 0-3 Real Madrid. Regular Season: Milwaukee Bucks 101-116 Golden State Warriors. Mbappe Surpasses Messi and Ronaldo in Career Stats at 28. Real Madrid visits Virtus Bologna tomorrow. Former Real Madrid manager identifies Mourinho's challenge with Vinicius: 'Not easy to navigate these moments'. Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching. Red Bull picks out the key factors to its 2026 F1 turnaround. The mind-blowing Max Verstappen statistic that proves Red Bull comeback</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-21/episode-2026-12-21.mp3" length="7000023" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-21/episode-2026-12-21.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 12:31:25 GMT</pubDate>
+    <itunes:duration>437</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Sun 20 Dec: 3rd ODI v Sri Lanka, Ahmedabad: India won by 9 wkts</title>
     <description>3rd ODI v Sri Lanka, Ahmedabad: India won by 9 wkts. Mourinho: “If the door to an Endrick exit was closed before, it’s even more closed now”. Fabrizio Romano provides fresh update on AC Milan’s pursuit of Real Madrid forward. Europa vs Real Madrid. Olise, no deal with Bayern as PSG and Real Madrid watch. India cricket board confirms funds secure after cyberattack on Bank of Maharashtra. India captain Shubman Gill confirms Test regulars will miss Zimbabwe ODI series. Shubman Gill, Virat Kohli rewrite India's ODI chase history with stunning partnership</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-20/episode-2026-12-20.mp3" length="4975011" type="audio/mpeg"/>
@@ -297,16 +307,6 @@
     <guid isPermaLink="false">sports-2026-11-17</guid>
     <pubDate>Tue, 17 Nov 2026 16:53:04 GMT</pubDate>
     <itunes:duration>478</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Mon 16 Nov: 5th ODI v New Zealand, Mount Maunganui: India won by 22 runs</title>
-    <description>5th ODI v New Zealand, Mount Maunganui: India won by 22 runs. Vinicius says transfer interest affected Real form. Bayern Munich News: Real Madrid to take a run at Aleksandar Pavlović?. 'Who is this cocky little guy?': Dale Steyn's first impression of Virat Kohli. Lewis Hamilton leadership questioned in Max Verstappen Ferrari 'solution'. Christian Horner reveals major unhappiness during Max Verstappen dominance. Verstappen loses another key Red Bull mechanic as Ford prepares 2027 Le Mans challenge. ‍‍‍++&gt;[vivo@HDFrances Tiafoe - Carlos Alcaraz En VIVO</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-16/episode-2026-11-16.mp3" length="6740888" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-16/episode-2026-11-16.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-16</guid>
-    <pubDate>Mon, 16 Nov 2026 14:04:28 GMT</pubDate>
-    <itunes:duration>421</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
