@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Tue 22 Dec: India, 1st T20I v Sri Lanka, this evening</title>
+    <description>Real Madrid squad rankings: Mbappe on song, but will Alexander-Arnold or Endrick get a chance?. Real Madrid Forward Sends Clear Message About His Future. Arda Guler Breaks a Long Term Cristiano Ronaldo Real Madrid Record. Real Madrid advances in Copa del Rey, Monaco seals top spot in Conference League. Why BCCI dropped plans to bring Rohit Sharma back as India captain for Zimbabwe ODIs: Report reveals. Why Kusal Mendis Isn't Worried About Vaibhav Sooryavanshi Ahead Of India-Sri Lanka T20Is?. Australia Suffer Major Setback Ahead Of Border-Gavaskar Trophy Against India. Zak Brown hails new F1 initiative as Max Verstappen voices opposition</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-22/episode-2026-12-22.mp3" length="5009283" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-22/episode-2026-12-22.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 05:55:46 GMT</pubDate>
+    <itunes:duration>313</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Mon 21 Dec: Deportivo 0-3 Real Madrid</title>
     <description>Deportivo 0-3 Real Madrid. Regular Season: Milwaukee Bucks 101-116 Golden State Warriors. Mbappe Surpasses Messi and Ronaldo in Career Stats at 28. Real Madrid visits Virtus Bologna tomorrow. Former Real Madrid manager identifies Mourinho's challenge with Vinicius: 'Not easy to navigate these moments'. Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching. Red Bull picks out the key factors to its 2026 F1 turnaround. The mind-blowing Max Verstappen statistic that proves Red Bull comeback</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-21/episode-2026-12-21.mp3" length="7000023" type="audio/mpeg"/>
@@ -297,16 +307,6 @@
     <guid isPermaLink="false">sports-2026-11-20</guid>
     <pubDate>Fri, 20 Nov 2026 15:20:00 GMT</pubDate>
     <itunes:duration>396</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Tue 17 Nov: Nitto ATP Finals, Group Stage: (2) Carlos Alcaraz (ESP) bt (7) Frances Tiafoe (USA) 6-2 6-2</title>
-    <description>Nitto ATP Finals, Group Stage: (2) Carlos Alcaraz (ESP) bt (7) Frances Tiafoe (USA) 6-2 6-2. Regular Season: New Orleans Pelicans 115-94 Golden State Warriors. Fan who racially abused Kylian Mbappe at LaLiga match avoids prison time. JJ Gabriel will sign a three-year deal with Real Madrid; club to pay €360,000 compensation to Man United - report. Vinicius Scores First-Ever Brazil Hat-Trick in Dominant 0-7 Rout of Singapore. Former Real Madrid star questions Vinicius' explanation over poor form: 'Sounds like an excuse'. India pacer Gurnoor Brar reprimanded by ICC for aggressive celebration. Gill confirms India will play four fast bowlers, backs Pant amidst questions about form and fitness</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-17/episode-2026-11-17.mp3" length="7649532" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-17/episode-2026-11-17.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-17</guid>
-    <pubDate>Tue, 17 Nov 2026 16:53:04 GMT</pubDate>
-    <itunes:duration>478</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
