@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Wed 23 Dec: 1st T20I v Sri Lanka, Rajkot: India won by 5 wkts</title>
+    <description>1st T20I v Sri Lanka, Rajkot: India won by 5 wkts. Real Madrid's Bellingham given freedom of Dudley. Real Madrid Knock Back Offer From Manchester United For Eder MIlitao. EuroLeague: Virtus Bologna beat Real Madrid 113-105. Cristiano Ronaldo needed 35 games, Arda Güler needed only 18: Real Madrid’s €20 million masterstroke. India squad for IND vs ZIM ODI series — Shreyas Iyer appointed captain, Kishan named vice-captain. Vaibhav Sooryavanshi makes home T20I debut as India bowl first. Vaibhav Sooryavanshi breaks Nitish Kumar's unique record with first match in India</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-23/episode-2026-12-23.mp3" length="6040807" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-23/episode-2026-12-23.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 05:16:30 GMT</pubDate>
+    <itunes:duration>377</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Tue 22 Dec: India, 1st T20I v Sri Lanka, this evening</title>
     <description>Real Madrid squad rankings: Mbappe on song, but will Alexander-Arnold or Endrick get a chance?. Real Madrid Forward Sends Clear Message About His Future. Arda Guler Breaks a Long Term Cristiano Ronaldo Real Madrid Record. Real Madrid advances in Copa del Rey, Monaco seals top spot in Conference League. Why BCCI dropped plans to bring Rohit Sharma back as India captain for Zimbabwe ODIs: Report reveals. Why Kusal Mendis Isn't Worried About Vaibhav Sooryavanshi Ahead Of India-Sri Lanka T20Is?. Australia Suffer Major Setback Ahead Of Border-Gavaskar Trophy Against India. Zak Brown hails new F1 initiative as Max Verstappen voices opposition</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-22/episode-2026-12-22.mp3" length="5009283" type="audio/mpeg"/>
@@ -297,16 +307,6 @@
     <guid isPermaLink="false">sports-2026-11-22</guid>
     <pubDate>Sun, 22 Nov 2026 13:43:33 GMT</pubDate>
     <itunes:duration>447</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Fri 20 Nov: Nitto ATP Finals, Group Stage: (2) Carlos Alcaraz (ESP) bt (5) Flavio Cobolli (ITA) 6-4 6-1</title>
-    <description>Nitto ATP Finals, Group Stage: (2) Carlos Alcaraz (ESP) bt (5) Flavio Cobolli (ITA) 6-4 6-1. Nitto ATP Finals, Group Stage: (2) Carlos Alcaraz (ESP) bt (4) Daniil Medvedev (RUS) 6-2 6-4. Regular Season: Memphis Grizzlies 126-98 Golden State Warriors. Regular Season: Dallas Mavericks 116-94 Golden State Warriors. Thibaut Courtois signs contract extension with Real Madrid till 2028. FULL LIST: Messi, Ronaldo, Mbappe lead 2026 Globe Soccer awards nominees. Confirmed: Real Madrid squad list to face Celta Vigo. Abhishek Sharma falls for 9 as India A begins Asia Cup Rising Stars campaign against Nepal</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-20/episode-2026-11-20.mp3" length="6330034" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-20/episode-2026-11-20.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-20</guid>
-    <pubDate>Fri, 20 Nov 2026 15:20:00 GMT</pubDate>
-    <itunes:duration>396</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
