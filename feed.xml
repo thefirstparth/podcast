@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Thu 24 Dec: Regular Season: Golden State Warriors 118-128 Dallas Mavericks</title>
+    <description>Regular Season: Golden State Warriors 118-128 Dallas Mavericks. Mourinho leads Real Madrid Christmas message to fans: 'Together we will fight for everything in 2027'. ‘The door is closed’: Man Utd’s Militão hopes face Real Madrid obstacle. Cristiano Ronaldo lifts 36th career trophy, Real Madrid offer congratulations. Gavaskar was a 'dictator': Ex-India cricketer comes out in support of Gambhir. Fined, handed a demerit point: Why Naman Dhir was penalised after India's 1st T20I win. Breakout star Jack Clayton ready for Boxing Day Test against New Zealand, but has an eye on the India challenge in 2027. Nathan Lyon braces for India's new-age batters in BGT: 'Everyone wants to play fast'</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-24/episode-2026-12-24.mp3" length="5848127" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-24/episode-2026-12-24.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-24</guid>
+    <pubDate>Thu, 24 Dec 2026 05:26:08 GMT</pubDate>
+    <itunes:duration>365</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Wed 23 Dec: 1st T20I v Sri Lanka, Rajkot: India won by 5 wkts</title>
     <description>1st T20I v Sri Lanka, Rajkot: India won by 5 wkts. Real Madrid's Bellingham given freedom of Dudley. Real Madrid Knock Back Offer From Manchester United For Eder MIlitao. EuroLeague: Virtus Bologna beat Real Madrid 113-105. Cristiano Ronaldo needed 35 games, Arda Güler needed only 18: Real Madrid’s €20 million masterstroke. India squad for IND vs ZIM ODI series — Shreyas Iyer appointed captain, Kishan named vice-captain. Vaibhav Sooryavanshi makes home T20I debut as India bowl first. Vaibhav Sooryavanshi breaks Nitish Kumar's unique record with first match in India</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-23/episode-2026-12-23.mp3" length="6040807" type="audio/mpeg"/>
@@ -297,16 +307,6 @@
     <guid isPermaLink="false">sports-2026-11-24</guid>
     <pubDate>Tue, 24 Nov 2026 08:49:36 GMT</pubDate>
     <itunes:duration>440</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Sun 22 Nov: Nitto ATP Finals, Semifinal: (2) Carlos Alcaraz (ESP) bt (3) Ben Shelton (USA) 3-6 6-3 7-6 (7-1)</title>
-    <description>Nitto ATP Finals, Semifinal: (2) Carlos Alcaraz (ESP) bt (3) Ben Shelton (USA) 3-6 6-3 7-6 (7-1). Real Madrid 2-1 Celta Vigo. Las Vegas Grand Prix race: Max Verstappen won from grid P1. Nitto ATP Finals, Semifinal: (1) Alexander Zverev (GER) bt (4) Daniil Medvedev (RUS) 7-6 (7-0) 6-4. Al Ahli 3-1 Al Nassr. Rafael Nadal joins Real Madrid's board of directors with 99.5 per cent member approval. Sergio Perez collision brings rest to frantic Las Vegas Grand Prix. Free streaming of European football in India — Real Madrid president Perez discusses UEFA’s bold plan</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-22/episode-2026-11-22.mp3" length="7146727" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-22/episode-2026-11-22.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-22</guid>
-    <pubDate>Sun, 22 Nov 2026 13:43:33 GMT</pubDate>
-    <itunes:duration>447</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
