@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Fri 25 Dec: 2nd T20I v Sri Lanka, Cuttack: India won by 30 runs</title>
+    <description>2nd T20I v Sri Lanka, Cuttack: India won by 30 runs. Regular Season: LA Clippers 114-109 Golden State Warriors. Real Madrid congratulate Cristiano Ronaldo after Al Nassr's Saudi Super Cup triumph. Franco Mastantuono's camp set for Fiorentina talks as Real Madrid block early loan exit despite lack of minutes. Arsenal could revive interest in Real Madrid forward in January; club open to offers. Most T20I runs in a calendar year: Full list as Ishan Kishan surpasses Mohammad Rizwan &amp; Suryakumar Yadav. ‘Tough on Surya’: Ajit Agarkar opens up on decision to remove Suryakumar Yadav after T20 World Cup triump. 'I had to put treatment on hold': How Ishan Kishan battled back spasm to power India to victory</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-25/episode-2026-12-25.mp3" length="6558658" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-25/episode-2026-12-25.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 05:11:26 GMT</pubDate>
+    <itunes:duration>410</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Thu 24 Dec: Regular Season: Golden State Warriors 118-128 Dallas Mavericks</title>
     <description>Regular Season: Golden State Warriors 118-128 Dallas Mavericks. Mourinho leads Real Madrid Christmas message to fans: 'Together we will fight for everything in 2027'. ‘The door is closed’: Man Utd’s Militão hopes face Real Madrid obstacle. Cristiano Ronaldo lifts 36th career trophy, Real Madrid offer congratulations. Gavaskar was a 'dictator': Ex-India cricketer comes out in support of Gambhir. Fined, handed a demerit point: Why Naman Dhir was penalised after India's 1st T20I win. Breakout star Jack Clayton ready for Boxing Day Test against New Zealand, but has an eye on the India challenge in 2027. Nathan Lyon braces for India's new-age batters in BGT: 'Everyone wants to play fast'</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-24/episode-2026-12-24.mp3" length="5848127" type="audio/mpeg"/>
@@ -297,16 +307,6 @@
     <guid isPermaLink="false">sports-2026-11-25</guid>
     <pubDate>Wed, 25 Nov 2026 07:22:02 GMT</pubDate>
     <itunes:duration>476</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Tue 24 Nov: Nitto ATP Finals, Final: (2) Carlos Alcaraz (ESP) bt (1) Alexander Zverev (GER) 6-2 7-6 (9-7)</title>
-    <description>Nitto ATP Finals, Final: (2) Carlos Alcaraz (ESP) bt (1) Alexander Zverev (GER) 6-2 7-6 (9-7). 1st Test v New Zealand, Wellington: Match drawn. Regular Season: Golden State Warriors 88-87 Boston Celtics. 'Only Messi and Ronaldo can sustain such a level!' - Courtois defends Vini. What Real Madrid are doing to get Vinicius Jr back on track. Real Madrid Rocked by Double Injury Blow Ahead of Crucial Champions League Push. Asia Cup Rising Stars: UAE elects to bat against India ‘A’. ICC has no plans to review saliva ban despite calls from Shubman Gill</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-24/episode-2026-11-24.mp3" length="7039729" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-24/episode-2026-11-24.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-24</guid>
-    <pubDate>Tue, 24 Nov 2026 08:49:36 GMT</pubDate>
-    <itunes:duration>440</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
