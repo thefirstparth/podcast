@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Sat 26 Dec: India, 3rd T20I v Sri Lanka, tomorrow evening</title>
+    <description>Real Madrid ready to consider Vinicius loan exit in January as Arsenal circle - report. Serie A club set €50 million price tag on 25-year-old Real Madrid target - report. Report: Jose Mourinho's message to Real Madrid ahead of January transfer window. Real Madrid are unbeaten without Vinicius. 'Don't have better option than Rohit right now': Ex-India pacer on 2027 ODI WC plans. Kishan's 82 leads India to yet another series win. Exclusive: Isack Hadjar reveals where Max Verstappen is 'on a very different scale'. The last five players to defeat Carlos Alcaraz at a Grand Slam ahead of the 2027 Australian Open</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-26/episode-2026-12-26.mp3" length="4866341" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-26/episode-2026-12-26.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 05:08:30 GMT</pubDate>
+    <itunes:duration>304</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Fri 25 Dec: 2nd T20I v Sri Lanka, Cuttack: India won by 30 runs</title>
     <description>2nd T20I v Sri Lanka, Cuttack: India won by 30 runs. Regular Season: LA Clippers 114-109 Golden State Warriors. Real Madrid congratulate Cristiano Ronaldo after Al Nassr's Saudi Super Cup triumph. Franco Mastantuono's camp set for Fiorentina talks as Real Madrid block early loan exit despite lack of minutes. Arsenal could revive interest in Real Madrid forward in January; club open to offers. Most T20I runs in a calendar year: Full list as Ishan Kishan surpasses Mohammad Rizwan &amp; Suryakumar Yadav. ‘Tough on Surya’: Ajit Agarkar opens up on decision to remove Suryakumar Yadav after T20 World Cup triump. 'I had to put treatment on hold': How Ishan Kishan battled back spasm to power India to victory</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-25/episode-2026-12-25.mp3" length="6558658" type="audio/mpeg"/>
@@ -298,15 +308,6 @@
     <guid isPermaLink="false">sports-2026-11-26</guid>
     <pubDate>Thu, 26 Nov 2026 07:13:50 GMT</pubDate>
     <itunes:duration>482</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Wed 25 Nov: Real Madrid 5-1 PSV Eindhoven</title>
-    <description>Real Madrid 5-1 PSV Eindhoven. Al Nassr 2-1 Al Sadd. TOP 10 PLAYERS: Real Madrid 5–1 PSV. Thibaut Courtois Wishes To Retire At Real Madrid. Mbappe joins Ronaldo and Messi in an elite Champions League club, but falls short of the Argentine in one r.... CTA president wants to rebuild relationship with Real Madrid amid refereeing tensions. Vaibhav Sooryavanshi scores fastest 200 in List A cricket as India thrash UAE. India, Pakistan players' conduct shameful: Harbhajan</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-25/episode-2026-11-25.mp3" length="7623618" type="audio/mpeg"/>
-    <guid isPermaLink="false">sports-2026-11-25</guid>
-    <pubDate>Wed, 25 Nov 2026 07:22:02 GMT</pubDate>
-    <itunes:duration>476</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
