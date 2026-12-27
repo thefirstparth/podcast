@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Sun 27 Dec: Regular Season: Golden State Warriors 108-116 Denver Nuggets</title>
+    <description>Regular Season: Golden State Warriors 108-116 Denver Nuggets. Papers: Alexander-Arnold to reject PL return. Vinicius alert to offers to leave Real Madrid this winter -report. Gambhir is world’s best white-ball coach: Irfan Pathan. 'I have worked hard enough': Tilak Varma expresses ambition of playing 2027 ODI World Cup amid India's middle-order dilemma. Shreyas Iyer in focus as India eye grand 2026 finish with Sri Lanka T20Is whitewash. Max Verstappen sets early Red Bull demands for F1 2027 title bid. Horner: Marko was 'furious' after Red Bull matched Verstappen's deal for Ricciardo</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-27/episode-2026-12-27.mp3" length="4784421" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-27/episode-2026-12-27.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-27</guid>
+    <pubDate>Sun, 27 Dec 2026 04:56:20 GMT</pubDate>
+    <itunes:duration>299</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Sat 26 Dec: India, 3rd T20I v Sri Lanka, tomorrow evening</title>
     <description>Real Madrid ready to consider Vinicius loan exit in January as Arsenal circle - report. Serie A club set €50 million price tag on 25-year-old Real Madrid target - report. Report: Jose Mourinho's message to Real Madrid ahead of January transfer window. Real Madrid are unbeaten without Vinicius. 'Don't have better option than Rohit right now': Ex-India pacer on 2027 ODI WC plans. Kishan's 82 leads India to yet another series win. Exclusive: Isack Hadjar reveals where Max Verstappen is 'on a very different scale'. The last five players to defeat Carlos Alcaraz at a Grand Slam ahead of the 2027 Australian Open</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-26/episode-2026-12-26.mp3" length="4866341" type="audio/mpeg"/>
@@ -298,16 +308,6 @@
     <guid isPermaLink="false">sports-2026-11-27</guid>
     <pubDate>Fri, 27 Nov 2026 07:09:57 GMT</pubDate>
     <itunes:duration>358</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Thu 26 Nov: Regular Season: Golden State Warriors 129-110 Sacramento Kings</title>
-    <description>Regular Season: Golden State Warriors 129-110 Sacramento Kings. Champions League power rankings: Real Madrid claim top spot as Man City, Arsenal, PSG stumble. Real Madrid players enjoying life under Mourinho. Bellingham magic lifts Real Madrid. The Mourinho Effect: His Spectacular Numbers at Real Madrid. India coach nearly falls off chair as Pant turns 'Stan Stan', plays local cricket. New Zealand and India hope Test cricket is in a giving mood at Hagley Oval. 'No Option But to Adapt': Tom Latham Counters Shubman Gill's Ball Quality Complaint</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-26/episode-2026-11-26.mp3" length="7720167" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-26/episode-2026-11-26.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-26</guid>
-    <pubDate>Thu, 26 Nov 2026 07:13:50 GMT</pubDate>
-    <itunes:duration>482</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
