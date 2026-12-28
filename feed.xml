@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Mon 28 Dec: 3rd T20I v Sri Lanka, Pune: India won by 17 runs</title>
+    <description>3rd T20I v Sri Lanka, Pune: India won by 17 runs. Regular Season: Golden State Warriors 105-104 Minnesota Timberwolves. Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves. Real Madrid beat Barça Basket 107-89 in Liga ACB. Real Madrid’s Yan Diomande has no limits, says man who discovered him: “He can win the Ballon d’Or”. Virat Kohli says ‘frightening our children crosses a line’ after fans mob car during family trip. India's batting carnage against SL scripts T20 history with rare 250-plus record. 'Will call Vaibhav': Suryakumar wants to discuss Sooryavanshi's 'crazy' bat swing</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-28/episode-2026-12-28.mp3" length="5601532" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-28/episode-2026-12-28.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 05:21:53 GMT</pubDate>
+    <itunes:duration>350</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Sun 27 Dec: Regular Season: Golden State Warriors 108-116 Denver Nuggets</title>
     <description>Regular Season: Golden State Warriors 108-116 Denver Nuggets. Papers: Alexander-Arnold to reject PL return. Vinicius alert to offers to leave Real Madrid this winter -report. Gambhir is world’s best white-ball coach: Irfan Pathan. 'I have worked hard enough': Tilak Varma expresses ambition of playing 2027 ODI World Cup amid India's middle-order dilemma. Shreyas Iyer in focus as India eye grand 2026 finish with Sri Lanka T20Is whitewash. Max Verstappen sets early Red Bull demands for F1 2027 title bid. Horner: Marko was 'furious' after Red Bull matched Verstappen's deal for Ricciardo</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-27/episode-2026-12-27.mp3" length="4784421" type="audio/mpeg"/>
@@ -298,16 +308,6 @@
     <guid isPermaLink="false">sports-2026-11-28</guid>
     <pubDate>Sat, 28 Nov 2026 19:14:04 GMT</pubDate>
     <itunes:duration>514</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Fri 27 Nov: Formula 1, Qatar Grand Prix, first practice, this evening</title>
-    <description>Confirmed: Real Madrid duo named in UEFA Champions League Team of the Week. How Mourinho Changed the Game in Real Madrid’s 5–1 Win Over PSV. Former Real Madrid star heaps praise on Arda Guler: 'Sees the game before everyone else'. Memorable day for Gurnoor Brar: Makes his Test debut for India and doesn’t take long to take his maiden wicket. Akash Deep sizzles, Jasprit Bumrah struggles as New Zealand frustrate India on Day 1. India's Pant joins New Zealand club match under false name. George Russell cools Max Verstappen feud by admitting: ‘It was quite amusing’. Max Verstappen and George Russell rivalry &quot;really cool for the sport&quot;, says F1 pundit</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-27/episode-2026-11-27.mp3" length="5725665" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-27/episode-2026-11-27.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-27</guid>
-    <pubDate>Fri, 27 Nov 2026 07:09:57 GMT</pubDate>
-    <itunes:duration>358</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
