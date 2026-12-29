@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Tue 29 Dec: Regular Season: Phoenix Suns 110-107 Golden State Warriors</title>
+    <description>Regular Season: Phoenix Suns 110-107 Golden State Warriors. Cristiano Ronaldo delivers anti-war message as Yamal and Mbappe honoured at Globe Soccer Awards. Mastantuono idea for Napoli and Real Madrid after Fiorentina tension. Kylian Mbappé Reveals the Advice Cristiano Ronaldo Gave Him When He Joined Real Madrid. Kapil Dev on Kohli incident: Fans should respect privacy, but players also have responsibility to inform government. 'I was collateral damage': Bhogle opens up on Gambhir's 'never held a bat' comment. BGT 2027: Corey Rocchiccioli likely to miss first two Tests for Australia vs India. Red Bull secure futures of two key figures with major new deals</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-29/episode-2026-12-29.mp3" length="5283883" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-29/episode-2026-12-29.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-29</guid>
+    <pubDate>Tue, 29 Dec 2026 06:26:03 GMT</pubDate>
+    <itunes:duration>330</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Mon 28 Dec: 3rd T20I v Sri Lanka, Pune: India won by 17 runs</title>
     <description>3rd T20I v Sri Lanka, Pune: India won by 17 runs. Regular Season: Golden State Warriors 105-104 Minnesota Timberwolves. Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves. Real Madrid beat Barça Basket 107-89 in Liga ACB. Real Madrid’s Yan Diomande has no limits, says man who discovered him: “He can win the Ballon d’Or”. Virat Kohli says ‘frightening our children crosses a line’ after fans mob car during family trip. India's batting carnage against SL scripts T20 history with rare 250-plus record. 'Will call Vaibhav': Suryakumar wants to discuss Sooryavanshi's 'crazy' bat swing</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-28/episode-2026-12-28.mp3" length="5601532" type="audio/mpeg"/>
@@ -298,16 +308,6 @@
     <guid isPermaLink="false">sports-2026-11-29</guid>
     <pubDate>Sun, 29 Nov 2026 05:59:04 GMT</pubDate>
     <itunes:duration>400</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Sat 28 Nov: Regular Season: Portland Trail Blazers 116-94 Golden State Warriors</title>
-    <description>Regular Season: Portland Trail Blazers 116-94 Golden State Warriors. OFFICIAL: Brahim Díaz signs Real Madrid contract extension. Mendy returns to Real Madrid’s squad list. Real Madrid announce squad for La Liga match against Alavés. Zabiri is LaLiga's most dangerous striker outside Real Madrid and Barcelona in the last 13 years. India's batting falters on testing Christchurch surface as New Zealand undo Akash Deep's hard work on Day 2. 'Who Will Win Tests For India?' 2011 World Cup Winner's Blunt Question After Mohammed Siraj Snub. Wicketless Jasprit Bumrah: worrying signs or statistical quirk?</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-28/episode-2026-11-28.mp3" length="8220882" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-28/episode-2026-11-28.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-28</guid>
-    <pubDate>Sat, 28 Nov 2026 19:14:04 GMT</pubDate>
-    <itunes:duration>514</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
