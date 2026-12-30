@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Wed 30 Dec: India, 1st ODI v Zimbabwe, Sunday afternoon</title>
+    <description>Real Madrid midfielder Pitarch joins Racing Santander on loan. New love for Real Madrid star Vinicius Junior?. Konate on Liverpool exit and wanting to become best in the world. WTC Final race: What does South Africa's Boxing Day Test win mean for India?. 'At least three Tests': Team India to have a fluid Bumrah workload plan for BGT. ‘It's his likes and dislikes’: Mohammed Shami hints at Gautam Gambhir's role in his India snub. &quot;I made him run 90 runs&quot;: Yuvraj Singh reveals how he disciplined Abhishek Sharma for sneaking out at night. Max Verstappen voted best F1 driver of 2026 by team bosses</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-30/episode-2026-12-30.mp3" length="5755758" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-30/episode-2026-12-30.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 05:31:08 GMT</pubDate>
+    <itunes:duration>360</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Tue 29 Dec: Regular Season: Phoenix Suns 110-107 Golden State Warriors</title>
     <description>Regular Season: Phoenix Suns 110-107 Golden State Warriors. Cristiano Ronaldo delivers anti-war message as Yamal and Mbappe honoured at Globe Soccer Awards. Mastantuono idea for Napoli and Real Madrid after Fiorentina tension. Kylian Mbappé Reveals the Advice Cristiano Ronaldo Gave Him When He Joined Real Madrid. Kapil Dev on Kohli incident: Fans should respect privacy, but players also have responsibility to inform government. 'I was collateral damage': Bhogle opens up on Gambhir's 'never held a bat' comment. BGT 2027: Corey Rocchiccioli likely to miss first two Tests for Australia vs India. Red Bull secure futures of two key figures with major new deals</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-29/episode-2026-12-29.mp3" length="5283883" type="audio/mpeg"/>
@@ -298,16 +308,6 @@
     <guid isPermaLink="false">sports-2026-11-30</guid>
     <pubDate>Mon, 30 Nov 2026 06:50:17 GMT</pubDate>
     <itunes:duration>469</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Sun 29 Nov: Real Madrid 1-2 Alavés</title>
-    <description>Real Madrid 1-2 Alavés. Sport: Real Madrid fans have had enough of Vinicius, and stacking forwards did not save Mourinho. Real Madrid makes Alexis Mac Allister transfer plan amid Liverpool contract talks. Alaves Hand Real Madrid a Major Blow With Surprise La Liga Victory. Siraj misses out again, India pick Prasidh Krishna as Akash Deep's concussion substitute. Dhruv Jurel fights, Jasprit Bumrah ends wicket drought but New Zealand still in driver's seat. 'Siraj could be too fresh to come in': Ashwin explains India's choice of substitute. India all out for 246 on day three, New Zealand lead by 110 runs</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-29/episode-2026-11-29.mp3" length="6409029" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-29/episode-2026-11-29.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 05:59:04 GMT</pubDate>
-    <itunes:duration>400</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
