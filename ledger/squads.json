@@ -40,7 +40,7 @@
    "Ángel Carvajal",
    "Alexis Ciria"
   ],
-  "as_of": "2026-12-29T06:08:48.091Z"
+  "as_of": "2026-12-30T05:13:05.430Z"
  },
  "Golden State Warriors": {
   "names": [
@@ -48,22 +48,20 @@
    "Jimmy Butler III",
    "LJ Cryer",
    "Stephen Curry",
-   "Draymond Green",
+   "Anthony Davis",
    "Al Horford",
    "Graham Ike",
    "Yaxel Lendeborg",
    "Malevy Leons",
    "De'Anthony Melton",
-   "Moses Moody",
    "Georges Niang",
    "Gary Payton II",
    "Brandin Podziemski",
-   "Kristaps Porzingis",
    "Will Richard",
    "Gui Santos",
    "Brandon Williams"
   ],
-  "as_of": "2026-12-29T06:08:48.091Z"
+  "as_of": "2026-12-30T05:13:05.430Z"
  },
  "Barcelona": {
   "names": [
@@ -103,7 +101,7 @@
    "Hamza Abdelkarim",
    "Òscar Gistau"
   ],
-  "as_of": "2026-12-29T06:08:48.091Z"
+  "as_of": "2026-12-30T05:13:05.430Z"
  },
  "Men's tennis": {
   "names": [
@@ -258,7 +256,7 @@
    "Vilius Gaubas",
    "Darwin Blanch"
   ],
-  "as_of": "2026-12-29T06:08:48.091Z"
+  "as_of": "2026-12-30T05:13:05.430Z"
  },
  "WTA": {
   "names": [
@@ -413,6 +411,6 @@
    "Tamara Zidansek",
    "Elsa Jacquemot"
   ],
-  "as_of": "2026-12-29T06:08:48.091Z"
+  "as_of": "2026-12-30T05:13:05.430Z"
  }
 }
