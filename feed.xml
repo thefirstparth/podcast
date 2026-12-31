@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Thu 31 Dec: India, 1st ODI v Zimbabwe, Sunday afternoon</title>
+    <description>Bellingham’s contract extension with Real Madrid is imminent -report. Santos goalkeeper Diogenes Vinicius dies after speedboat accident. Thiago Pitarch explains his decision to leave Real Madrid on loan. Fabrizio Romano reveals Real Madrid decision on selling ex-Chelsea star to Man Utd after 'surprise talks'. Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on. R Ashwin wants medical team to decide Jasprit Bumrah's workload management, not the pacer himself. ‘Yashasvi Jaiswal, KL Rahul key to India’s BGT success’: Former national selector Jatin Paranjpe. Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-31/episode-2026-12-31.mp3" length="5456082" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-31/episode-2026-12-31.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 05:33:01 GMT</pubDate>
+    <itunes:duration>341</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Wed 30 Dec: India, 1st ODI v Zimbabwe, Sunday afternoon</title>
     <description>Real Madrid midfielder Pitarch joins Racing Santander on loan. New love for Real Madrid star Vinicius Junior?. Konate on Liverpool exit and wanting to become best in the world. WTC Final race: What does South Africa's Boxing Day Test win mean for India?. 'At least three Tests': Team India to have a fluid Bumrah workload plan for BGT. ‘It's his likes and dislikes’: Mohammed Shami hints at Gautam Gambhir's role in his India snub. &quot;I made him run 90 runs&quot;: Yuvraj Singh reveals how he disciplined Abhishek Sharma for sneaking out at night. Max Verstappen voted best F1 driver of 2026 by team bosses</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-30/episode-2026-12-30.mp3" length="5755758" type="audio/mpeg"/>
@@ -298,16 +308,6 @@
     <guid isPermaLink="false">sports-2026-12-01</guid>
     <pubDate>Tue, 01 Dec 2026 17:53:35 GMT</pubDate>
     <itunes:duration>449</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Mon 30 Nov: Qatar Grand Prix race: Max Verstappen P4 from grid P6</title>
-    <description>Qatar Grand Prix race: Max Verstappen P4 from grid P6. Regular Season: Golden State Warriors 105-103 LA Clippers. Real Madrid stumble in La Liga title chase with 2-1 loss to Alaves as Jude Bellingham sees red. Bellingham takes accountability for his red card against Alavés. TOP 10 PLAYERS: Real Madrid 1–2 Deportivo Alavés. AC Milan to offer Real Madrid buy-back clause in new Endrick bid. India vs New Zealand, 2nd Test: Rahul, Padikkal keep visitors afloat in chase of 418. Rahul, Padikkal lead India's fight to keep win alive</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-30/episode-2026-11-30.mp3" length="7508679" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-11-30/episode-2026-11-30.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-11-30</guid>
-    <pubDate>Mon, 30 Nov 2026 06:50:17 GMT</pubDate>
-    <itunes:duration>469</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
