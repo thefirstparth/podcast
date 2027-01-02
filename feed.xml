@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://thefirstparth.github.io/podcast/cover.jpg"/>
   <item>
+    <title>Sat 2 Jan: India, 1st ODI v Zimbabwe, tomorrow afternoon</title>
+    <description>Real Madrid Make A Call On Arsenal-Linked Winger: Should They Keep Him Beyond The Summer?. Real Madrid could consider bringing back 19-year-old loanee following Endrick injury. BCCI wants Rohit, Kohli in leadership group to steady dressing room ahead of WC. BCCI To Announce India's Squad For Border-Gavaskar Trophy Next Week. 'They are exemplary': Kanitkar lauds Kohli, Rohit's influence on India's next generation ahead of Zimbabwe ODIs. Verstappen: ‘My new Red Bull deal could be my last in F1’. Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari. Carlos Alcaraz receives one of Spain's highest sporting honors</description>
+    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2027-01-02/episode-2027-01-02.mp3" length="4923184" type="audio/mpeg"/>
+    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2027-01-02/episode-2027-01-02.vtt" type="text/vtt" language="en"/>
+    <guid isPermaLink="false">sports-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 05:20:22 GMT</pubDate>
+    <itunes:duration>308</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Fri 1 Jan: Regular Season: Golden State Warriors 106-105 Houston Rockets</title>
     <description>Regular Season: Golden State Warriors 106-105 Houston Rockets. Confirmed: Real Madrid sign JJ Gabriel from Manchester United. Real Madrid hit by double injury blow: Thibaut Courtois out with ankle sprain; Endrick set for foot surgery. Real Madrid dealt major scare as key veteran suffers ankle injury during training. 'There will be dew': Eden curator's big warning ahead of India-Zimbabwe ODI. ODI World Cup 2027: If Ro-Ko rise, India will shine. No Kohli, Rohit or Sooryavanshi! Suryakumar names his cricketers of the year. Arsenal midfielder Max Dowman signs first professional contract on 17th birthday</description>
     <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2027-01-01/episode-2027-01-01.mp3" length="5743638" type="audio/mpeg"/>
@@ -298,16 +308,6 @@
     <guid isPermaLink="false">sports-2026-12-04</guid>
     <pubDate>Fri, 04 Dec 2026 11:14:35 GMT</pubDate>
     <itunes:duration>356</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Wed 2 Dec: Regular Season: Golden State Warriors 110-114 Utah Jazz</title>
-    <description>Regular Season: Golden State Warriors 110-114 Utah Jazz. Bellingham to travel with Real Madrid hoping his red card is revoked. Bellingham appeal against diving dismissal rejected. JJ Gabriel transfer from Manchester United to Real Madrid not in danger despite delays - Romano. Gautam Gambhir’s outburst: Have nothing to say now which may cause further turmoil, says Gavaskar. 'Trying to find excuses': Gambhir under fire from all sides after 'hit me' presser. 'Please let cricket remain cricket': Mohsin Naqvi calls out India-Pakistan hostility. From R Ashwin to Sanjay Manjrekar to Ravi Shastri to Harsha Bhogle: Who said what after Gautam Gambhir’s vicious remarks</description>
-    <enclosure url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-02/episode-2026-12-02.mp3" length="5631207" type="audio/mpeg"/>
-    <podcast:transcript url="https://github.com/thefirstparth/podcast/releases/download/ep-2026-12-02/episode-2026-12-02.vtt" type="text/vtt" language="en"/>
-    <guid isPermaLink="false">sports-2026-12-02</guid>
-    <pubDate>Wed, 02 Dec 2026 17:23:24 GMT</pubDate>
-    <itunes:duration>352</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
